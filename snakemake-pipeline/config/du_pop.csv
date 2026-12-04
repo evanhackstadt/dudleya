@@ -1,16 +1,109 @@
 DU#,Population Name,Population Code
-10,Little Uvas Creek,CY_UVAC
-100,Rancho San Vicente,RSV
-101,Rancho San Vicente,RSV
-102,Rancho San Vicente,RSV
-103,Rancho San Vicente,RSV
-104,Rancho San Vicente,RSV
+1,Dude Rock,DUD
+4A,Dude Rock,DUD
+7,Rancho San Vicente,RSV
+8,Dude Rock,DUD
+9,Baird Ridgeline ,BAI
+10,Little Uvas Creek ,CY_UVAC
+11,Los Gatos Creek ,CY_LGC
+12,Little Uvas Creek,CY_UVAC
+13,Dude Rock  ,DUD
+14,Sierra Azule  ,CY_SIE
+15,Dude Rock ,DUD
+16,Dude Rock  ,DUD
+17,Dude Rock  ,DUD
+18,Dude Rock  ,DUD
+19,Stiles Ranch,STI
+20,Dude Rock  ,DUD
+21,Sierra Azule ,CY_SIE
+22,Little Uvas Creek  ,CY_UVAC
+23,Crosp Mid-Elev. Transect,CROM
+24,Little Uvas Creek  ,CY_UVAC
+25,Dude Rock  ,DUD
+26,Rancho San Vicente  ,RSV
+27,Dude Rock  ,DUD
+28,Dude Rock  ,DUD
+29,Little Uvas Creek ,CY_UVAC
+30,Dude Rock  ,DUD
+31,Stiles Ranch,STI
+32,Dude Rock  ,DUD
+33,Dude Rock,DUD
+34,Dude Rock  ,DUD
+35,Dude Rock  ,DUD
+36,Dude Rock  ,DUD
+37,Sierra Azule,CY_SIE
+38,Dude Rock  ,DUD
+39,Dude Rock  ,DUD
+40,Dude Rock  ,DUD
+41,Little Uvas Creek,CY_UVAC
+42,"""Dud Tulare Hill-2""  ",TUL2
+43,Dude Rock (24-261 color) ,DUD
+44,Crosp Mid-Elev. Transect,CROM
+45,Stiles Ranch  ,STI
+46,Stiles Ranch  ,STI
+47,Stiles Ranch  ,STI
+48,Stiles Ranch  ,STI
+49,Stiles Ranch  ,STI
+50,Stiles Ranch  ,STI
+51,Stiles Ranch  ,STI
+52,Stiles Ranch  ,STI
+53,Stiles Ranch  ,STI
+54,Stiles Ranch  ,STI
+55,Stiles Ranch  ,STI
+56,Stiles Ranch  ,STI
+57,Stiles Ranch  ,STI
+58,Stiles Ranch  ,STI
+59,Stiles Ranch  ,STI
+60,Stiles Ranch  ,STI
+61,Stiles Ranch  ,STI
+62,Stiles Ranch  ,STI
+63,Stiles Ranch  ,STI
+64,Dana Rock ,DAN
+65,Dana Rock ,DAN
+66,Dana Rock ,DAN
+67,Dana Rock ,DAN
+68,Dana Rock ,DAN
+69,Dana Rock ,DAN
+70,Dana Rock ,DAN
+71,Dana Rock ,DAN
+72,Dana Rock ,DAN
+73,Dana Rock ,DAN
+74,Dana Rock ,DAN
+75,Dana Rock ,DAN
+76,Dana Rock ,DAN
+77,Dana Rock ,DAN
+78,Dana Rock ,DAN
+79,Dana Rock ,DAN
+80,Dana Rock ,DAN
+81,Dana Rock ,DAN
+82,Dana Rock ,DAN
+83,Dana Rock ,DAN
+84,Rancho San Vicente  ,RSV
+85,Rancho San Vicente  ,RSV
+86,Rancho San Vicente  ,RSV
+87,Rancho San Vicente  ,RSV
+88,Rancho San Vicente  ,RSV
+89,Rancho San Vicente  ,RSV
+90,Rancho San Vicente  ,RSV
+91,Rancho San Vicente  ,RSV
+92,Rancho San Vicente  ,RSV
+93,Rancho San Vicente  ,RSV
+94,Rancho San Vicente  ,RSV
+95,Rancho San Vicente  ,RSV
+96,Rancho San Vicente  ,RSV
+97,Rancho San Vicente  ,RSV
+98,Rancho San Vicente  ,RSV
+99,Rancho San Vicente  ,RSV
+100,Rancho San Vicente  ,RSV
+101,Rancho San Vicente  ,RSV
+102,Rancho San Vicente  ,RSV
+103,Rancho San Vicente  ,RSV
+104,Rancho San Vicente  ,RSV
 105,O'Connell Ranch Pacheco Pass,OCO
 106,O'Connell Ranch Pacheco Pass,OCO
 107,O'Connell Ranch Pacheco Pass,OCO
 108,O'Connell Ranch Pacheco Pass,OCO
 109,O'Connell Ranch Pacheco Pass,OCO
-11,Los Gatos Creek ,CY_LGC
 110,O'Connell Ranch Pacheco Pass,OCO
 111,O'Connell Ranch Pacheco Pass,OCO
 112,O'Connell Ranch Pacheco Pass,OCO
@@ -21,7 +114,6 @@ DU#,Population Name,Population Code
 117,O'Connell Ranch Pacheco Pass,OCO
 118,O'Connell Ranch Pacheco Pass,OCO
 119,O'Connell Ranch Pacheco Pass,OCO
-12,Little Uvas Creek,CY_UVAC
 120,O'Connell Ranch Pacheco Pass,OCO
 121,O'Connell Ranch Pacheco Pass,OCO
 122,O'Connell Ranch Pacheco Pass,OCO
@@ -32,7 +124,6 @@ DU#,Population Name,Population Code
 127,Little Uvas Road  ,CY_UVAR
 128,Little Uvas Road  ,CY_UVAR
 129,Little Uvas Road  ,CY_UVAR
-13,Dude Rock,DUD
 130,Little Uvas Road  ,CY_UVAR
 131,Little Uvas Road  ,CY_UVAR
 132,Little Uvas Road  ,CY_UVAR
@@ -43,7 +134,6 @@ DU#,Population Name,Population Code
 137,Little Uvas Road  ,CY_UVAR
 138,Little Uvas Road  ,CY_UVAR
 139,Malech Ranch  ,MALR
-14,Sierra Azule,CY_SIE
 140,Malech Ranch  ,MALR
 141,Fremont Peak ,LA_FRE
 142,Fremont Peak ,LA_FRE
@@ -54,7 +144,6 @@ DU#,Population Name,Population Code
 147,Fremont Peak ,LA_FRE
 148,Fremont Peak ,LA_FRE
 149,Fremont Peak ,LA_FRE
-15,Dude Rock,DUD
 150,Fremont Peak ,LA_FRE
 151,Upper Little Uvas Road ,CY_UVAU
 152,Upper Little Uvas Road ,CY_UVAU
@@ -65,7 +154,6 @@ DU#,Population Name,Population Code
 157,Quicksilver NE,QUIN
 158,Quicksilver NE,QUIN
 159,Quicksilver NE,QUIN
-16,Dude Rock,DUD
 160,Quicksilver NE,QUIN
 161,Quicksilver NE,QUIN
 162,Quicksilver NE,QUIN
@@ -76,7 +164,6 @@ DU#,Population Name,Population Code
 167,Quicksilver NE,QUIN
 168,Quicksilver NE,QUIN
 169,Quicksilver NE,QUIN
-17,Dude Rock,DUD
 170,Quicksilver NE,QUIN
 171,Quicksilver NE,QUIN
 172,Quicksilver NE,QUIN
@@ -87,7 +174,6 @@ DU#,Population Name,Population Code
 177,Dove Road ,DOV
 178,Dove Road ,DOV
 179,Dove Road ,DOV
-18,Dude Rock,DUD
 180,Dove Road ,DOV
 181,Crosp South End  ,CROS
 182,Crosp South End  ,CROS
@@ -98,7 +184,6 @@ DU#,Population Name,Population Code
 187,Crosp South End  ,CROS
 188,Crosp South End  ,CROS
 189,Crosp South End  ,CROS
-19,Stiles Ranch,STI
 190,Crosp South End  ,CROS
 191,Crosp South End  ,CROS
 192,Crosp South End  ,CROS
@@ -109,8 +194,6 @@ DU#,Population Name,Population Code
 197,Crosp South End  ,CROS
 198,Crosp South End  ,CROS
 199,Crosp South End  ,CROS
-1A,Dude Rock,DUD
-20,Dude Rock,DUD
 200,Crosp South End  ,CROS
 201,Malech Vista  ,MALV
 202,Malech Vista  ,MALV
@@ -121,7 +204,6 @@ DU#,Population Name,Population Code
 207,Malech Vista  ,MALV
 208,Malech Vista  ,MALV
 209,Malech Vista  ,MALV
-21,Sierra Azule,CY_SIE
 210,Malech Vista  ,MALV
 211,Malech Vista  ,MALV
 212,Malech Vista  ,MALV
@@ -132,7 +214,6 @@ DU#,Population Name,Population Code
 217,Malech Vista  ,MALV
 218,Malech Vista  ,MALV
 219,Malech Vista  ,MALV
-22,Little Uvas Creek,CY_UVAC
 220,Malech Vista  ,MALV
 221,Malech Vista  ,MALV
 222,Baird Ridgeline ,BAI
@@ -143,7 +224,6 @@ DU#,Population Name,Population Code
 227,Baird Ridgeline ,BAI
 228,Baird Ridgeline ,BAI
 229,Baird Ridgeline ,BAI
-23,Crosp Mid-Elev. Transect,CROM
 230,Baird Ridgeline ,BAI
 231,Baird Ridgeline ,BAI
 232,Baird Ridgeline ,BAI
@@ -154,32 +234,29 @@ DU#,Population Name,Population Code
 237,Baird Ridgeline ,BAI
 238,Baird Ridgeline ,BAI
 239,Baird Ridgeline ,BAI
-24,Little Uvas Creek,CY_UVAC
 240,Baird Ridgeline ,BAI
 241,Baird Ridgeline ,BAI
-242,Tulare PGE Rd.,TULPG
-243,Tulare PGE Rd.,TULPG
-244,Tulare PGE Rd.,TULPG
-245,Tulare PGE Rd.,TULPG
-246,Tulare PGE Rd.,TULPG
-247,Tulare PGE Rd.,TULPG
-248,Tulare PGE Rd.,TULPG
-249,Tulare PGE Rd.,TULPG
-25,Dude Rock,DUD
-250,Tulare PGE Rd.,TULPG
-251,Tulare PGE Rd.,TULPG
-252,Tulare PGE Rd.,TULPG
-253,Tulare PGE Rd.,TULPG
-254,Tulare PGE Rd.,TULPG
-255,Tulare PGE Rd.,TULPG
-256,Tulare PGE Rd.,TULPG
-257,Tulare PGE Rd.,TULPG
-258,Tulare PGE Rd.,TULPG
-259,Tulare PGE Rd.,TULPG
-26,Rancho San Vicente,RSV
-260,Tulare PGE Rd.,TULPG
-261,Tulare PGE Rd.,TULPG
-262,Tulare PGE Rd.,TULPG
+242,Tulare PGE Rd. ,TULPG
+243,Tulare PGE Rd. ,TULPG
+244,Tulare PGE Rd. ,TULPG
+245,Tulare PGE Rd. ,TULPG
+246,Tulare PGE Rd. ,TULPG
+247,Tulare PGE Rd. ,TULPG
+248,Tulare PGE Rd. ,TULPG
+249,Tulare PGE Rd. ,TULPG
+250,Tulare PGE Rd. ,TULPG
+251,Tulare PGE Rd. ,TULPG
+252,Tulare PGE Rd. ,TULPG
+253,Tulare PGE Rd. ,TULPG
+254,Tulare PGE Rd. ,TULPG
+255,Tulare PGE Rd. ,TULPG
+256,Tulare PGE Rd. ,TULPG
+257,Tulare PGE Rd. ,TULPG
+258,Tulare PGE Rd. ,TULPG
+259,Tulare PGE Rd. ,TULPG
+260,Tulare PGE Rd. ,TULPG
+261,Tulare PGE Rd.  ,TULPG
+262,Tulare PGE Rd.  ,TULPG
 263,Tilton Ranch Road  ,TIL
 264,Tilton Ranch Road  ,TIL
 265,Tilton Ranch Road  ,TIL
@@ -187,7 +264,6 @@ DU#,Population Name,Population Code
 267,Tilton Ranch Road  ,TIL
 268,Tilton Ranch Road  ,TIL
 269,Tilton Ranch Road  ,TIL
-27,Dude Rock,DUD
 270,Tilton Ranch Road  ,TIL
 271,Tilton Ranch Road  ,TIL
 272,Tilton Ranch Road  ,TIL
@@ -198,31 +274,28 @@ DU#,Population Name,Population Code
 277,Tilton Ranch Road  ,TIL
 278,Tilton Ranch Road  ,TIL
 279,Tilton Ranch Road  ,TIL
-28,Dude Rock,DUD
 280,Tilton Ranch Road  ,TIL
 281,Tilton Ranch Road  ,TIL
 282,Tilton Ranch Road  ,TIL
-283,Dude Sup Rock,DUD
-284,Dude Sup Rock,DUD
-285,Dude Sup Rock,DUD
-286,Dude Sup Rock,DUD
-287,Dude Sup Rock,DUD
-288,Dude Sup Rock,DUD
-289,Dude Sup Rock,DUD
-29,Little Uvas Creek,CY_UVAC
-290,Dude Sup Rock,DUD
-291,Dude Sup Rock,DUD
-292,Dude Sup Rock,DUD
-293,Dude Sup Rock,DUD
-294,Dude Sup Rock,DUD
-295,Dude Sup Rock,DUD
-296,Dude Sup Rock,DUD
-297,Dude Sup Rock,DUD
-298,Dude Sup Rock,DUD
-299,Dude Sup Rock,DUD
-30,Dude Rock,DUD
-300,Dude Sup Rock,DUD
-301,Dude Sup Rock,DUD
+283,Dude Sup Rock ,DUD
+284,Dude Sup Rock ,DUD
+285,Dude Sup Rock ,DUD
+286,Dude Sup Rock ,DUD
+287,Dude Sup Rock ,DUD
+288,Dude Sup Rock ,DUD
+289,Dude Sup Rock ,DUD
+290,Dude Sup Rock ,DUD
+291,Dude Sup Rock ,DUD
+292,Dude Sup Rock ,DUD
+293,Dude Sup Rock ,DUD
+294,Dude Sup Rock ,DUD
+295,Dude Sup Rock ,DUD
+296,Dude Sup Rock ,DUD
+297,Dude Sup Rock ,DUD
+298,Dude Sup Rock ,DUD
+299,Dude Sup Rock ,DUD
+300,Dude Sup Rock ,DUD
+301,Dude Sup Rock ,DUD
 302,Tulare Hill NW Parks ,TULP
 303,Tulare Hill NW Parks ,TULP
 304,Tulare Hill NW Parks ,TULP
@@ -231,7 +304,6 @@ DU#,Population Name,Population Code
 307,Tulare Hill NW Parks ,TULP
 308,Tulare Hill NW Parks ,TULP
 309,Tulare Hill NW Parks ,TULP
-31,Stiles Ranch,STI
 310,Tulare Hill NW Parks ,TULP
 311,Tulare Hill NW Parks ,TULP
 312,Tulare Hill NW Parks ,TULP
@@ -242,7 +314,6 @@ DU#,Population Name,Population Code
 317,Tulare Hill NW Parks ,TULP
 318,Tulare Hill NW Parks ,TULP
 319,Tulare Hill NW Parks ,TULP
-32,Dude Rock,DUD
 320,Tulare Hill NW Parks ,TULP
 321,Tulare Hill NW Parks ,TULP
 322,Tulare Hill NW Parks ,TULP
@@ -263,9 +334,6 @@ DU#,Population Name,Population Code
 337,Tulare Mec ,TULM
 338,Tulare Mec ,TULM
 339,Tulare Mec ,TULM
-33A,Dude Rock,DUD
-33B,Dude Rock,DUD
-34,Silver Creek Golf ,SILG
 340,Tulare Mec ,TULM
 341,Tulare Mec ,TULM
 342,Tulare Mec ,TULM
@@ -276,7 +344,6 @@ DU#,Population Name,Population Code
 347,Silver Creek Golf ,SILG
 348,Silver Creek Golf ,SILG
 349,Silver Creek Golf ,SILG
-35,Silver Creek Golf ,SILG
 350,Silver Creek Golf ,SILG
 351,Silver Creek Golf ,SILG
 352,Silver Creek Golf ,SILG
@@ -287,7 +354,6 @@ DU#,Population Name,Population Code
 357,Silver Creek Golf ,SILG
 358,Silver Creek Golf ,SILG
 359,Silver Creek Golf ,SILG
-36,Dude Rock,DUD
 360,Silver Creek Golf ,SILG
 361,Silver Creek Golf ,SILG
 362,Silver Creek Golf ,SILG
@@ -298,7 +364,6 @@ DU#,Population Name,Population Code
 367,KC Transect ,KIRT
 368,KC Transect ,KIRT
 369,KC Transect ,KIRT
-37,Sierra Azule,CY_SIE
 370,KC Transect ,KIRT
 371,KC Transect ,KIRT
 372,KC Transect ,KIRT
@@ -319,14 +384,6 @@ DU#,Population Name,Population Code
 387,Crosp Bench ,CROB
 388,Crosp Bench ,CROB
 389,Crosp Bench ,CROB
-38A,Dude Rock,DUD
-38B,Dude Rock,DUD
-38C,Dude Rock,DUD
-38D,Dude Rock,DUD
-38E,Dude Rock,DUD
-38F,Dude Rock,DUD
-38G,Dude Rock,DUD
-39,Dude Rock,DUD
 390,Crosp Bench ,CROB
 391,Crosp Bench ,CROB
 392,Crosp Bench ,CROB
@@ -334,33 +391,30 @@ DU#,Population Name,Population Code
 394,Crosp Bench ,CROB
 395,Crosp Bench ,CROB
 396,Crosp Bench ,CROB
-397,CR (Dsp.) Transect ,CROT
-398,CR (Dsp.) Transect ,CROT
-399,CR (Dsp.) Transect ,CROT
-40,Dude Rock,DUD
-400,CR (Dsp.) Transect ,CROT
-401,CR (Dsp.) Transect ,CROT
-402,CR (Dsp.) Transect ,CROT
-403,CR (Dsp.) Transect ,CROT
-404,CR (Dsp.) Transect ,CROT
-405,CR (Dsp.) Transect ,CROT
-406,CR (Dsp.) Transect ,CROT
-407,CR (Dsp.) Transect ,CROT
-408,CR (Dsp.) Transect ,CROT
-409,CR (Dsp.) Transect ,CROT
-41,Little Uvas Creek,CY_UVAC
-410,CR (Dsp.) Transect ,CROT
-411,CR (Dsp.) Transect ,CROT
-412,CR (Dsp.) Transect ,CROT
-413,CR (Dsp.) Transect ,CROT
-414,CR (Dsp.) Transect ,CROT
-415,CR (Dsp.) Transect ,CROT
-416,CR (Dsp.) Transect ,CROT
-417,CR (Dsp.) Transect ,CROT
-418,CR (Dsp.) Transect ,CROT
-419,CR (Dsp.) Transect ,CROT
-42,"""Dud Tulare Hill-2""  ",TUL2
-420,CR (Dsp.) Transect ,CROT
+397,CR (OSP) Transect ,CROT
+398,CR (OSP) Transect ,CROT
+399,CR (OSP) Transect ,CROT
+400,CR (OSP) Transect ,CROT
+401,CR (OSP) Transect ,CROT
+402,CR (OSP) Transect ,CROT
+403,CR (OSP) Transect ,CROT
+404,CR (OSP) Transect ,CROT
+405,CR (OSP) Transect ,CROT
+406,CR (OSP) Transect ,CROT
+407,CR (OSP) Transect ,CROT
+408,CR (OSP) Transect ,CROT
+409,CR (OSP) Transect ,CROT
+410,CR (OSP) Transect ,CROT
+411,CR (OSP) Transect ,CROT
+412,CR (OSP) Transect ,CROT
+413,CR (OSP) Transect ,CROT
+414,CR (OSP) Transect ,CROT
+415,CR (OSP) Transect ,CROT
+416,CR (OSP) Transect ,CROT
+417,CR (OSP) Transect ,CROT
+418,CR (OSP) Transect ,CROT
+419,CR (OSP) Transect ,CROT
+420,CR (OSP) Transect ,CROT
 421,Kirby N. Rd. Canyon ,KIRN
 422,Kirby N. Rd. Canyon ,KIRN
 423,Kirby N. Rd. Canyon ,KIRN
@@ -370,7 +424,6 @@ DU#,Population Name,Population Code
 427,Kirby N. Rd. Canyon ,KIRN
 428,Kirby N. Rd. Canyon ,KIRN
 429,Kirby N. Rd. Canyon ,KIRN
-43,Dude Rock (24-261 color) ,DUD
 430,Kirby N. Rd. Canyon ,KIRN
 431,Kirby N. Rd. Canyon ,KIRN
 432,Kirby N. Rd. Canyon ,KIRN
@@ -381,20 +434,18 @@ DU#,Population Name,Population Code
 437,Kirby N. Rd. Canyon ,KIRN
 438,Kirby N. Rd. Canyon ,KIRN
 439,Kirby N. Rd. Canyon ,KIRN
-44,Crosp Mid-Elev. Transect,CROM
 440,Kirby N. Rd. Canyon ,KIRN
 441,Kirby N. Rd. Canyon ,KIRN
 442,Kirby N. Rd. Canyon ,KIRN
 443,Kirby N. Rd. Canyon ,KIRN
 444,Kirby N. Rd. Canyon ,KIRN
-445,Sierra Azule,CY_SIE
-446,Sierra Azule,CY_SIE
-447,Sierra Azule,CY_SIE
-448,Sierra Azule,CY_SIE
-449,Sierra Azule,CY_SIE
-45,Stiles Ranch,STI
-450,Sierra Azule,CY_SIE
-451,Sierra Azule,CY_SIE
+445,Sierra Azule ,CY_SIE
+446,Sierra Azule ,CY_SIE
+447,Sierra Azule ,CY_SIE
+448,Sierra Azule ,CY_SIE
+449,Sierra Azule ,CY_SIE
+450,Sierra Azule ,CY_SIE
+451,Sierra Azule ,CY_SIE
 452,TH- Transect ,TULT
 453,TH- Transect ,TULT
 454,TH- Transect ,TULT
@@ -403,7 +454,6 @@ DU#,Population Name,Population Code
 457,TH- Transect ,TULT
 458,TH- Transect ,TULT
 459,TH- Transect ,TULT
-46,Stiles Ranch,STI
 460,TH- Transect ,TULT
 461,TH- Transect ,TULT
 462,TH- Transect ,TULT
@@ -414,7 +464,6 @@ DU#,Population Name,Population Code
 467,TH- Transect ,TULT
 468,TH- Transect ,TULT
 469,TH- Transect ,TULT
-47,Stiles Ranch,STI
 470,TH- Transect ,TULT
 471,TH- Transect ,TULT
 472,TH- Transect ,TULT
@@ -424,31 +473,27 @@ DU#,Population Name,Population Code
 476,TH- Transect ,TULT
 477,TH- Transect ,TULT
 478,TH- Transect ,TULT
-479,TH- Transect ,TULT
-48,Stiles Ranch,STI
-480,TH- Transect ,TULT
-481,TH- Transect ,TULT
-482,TH- Transect ,TULT
-483,TH- Transect ,TULT
-484,TH- Transect ,TULT
-485,TH- Transect ,TULT
-486,TH- Transect ,TULT
-487,TH- Transect ,TULT
-488,TH- Transect ,TULT
-489,TH- Transect ,TULT
-49,Stiles Ranch,STI
-490,TH- Transect ,TULT
-491,TH- Transect ,TULT
-492,TH- Transect ,TULT
-493,TH Clone site 2,TUL2
-494,TH Clone site 2,TUL2
-495,TH Clone site 2,TUL2
+479,TH Clone site 1,TUL2
+480,TH Clone site 1,TUL2
+481,TH Clone site 1,TUL2
+482,TH Clone site 1,TUL2
+483,TH Clone site 1,TUL2
+484,TH Clone site 1,TUL2
+485,TH Clone site 1,TUL2
+486,TH Clone site 1,TUL2
+487,TH Clone site 1,TUL2
+488,TH Clone site 1,TUL2
+489,TH Clone site 1,TUL2
+490,TH Clone site 1,TUL2
+491,TH Clone site 1,TUL2
+492,TH Clone site 1,TUL2
+493,TH Clone site 2 ,TUL2
+494,TH Clone site 2 ,TUL2
+495,TH Clone site 2 ,TUL2
 496,TH Clone site 2,TUL2
 497,TH Clone site 2,TUL2
 498,TH Clone site 2,TUL2
 499,TH Clone site 2,TUL2
-4A,Dude Rock,DUD
-50,Stiles Ranch,STI
 500,TH Clone site 2,TUL2
 501,TH Clone site 2,TUL2
 502,TH Clone site 2,TUL2
@@ -456,22 +501,20 @@ DU#,Population Name,Population Code
 504,TH Clone site 2,TUL2
 505,TH Clone site 2,TUL2
 506,TH Clone site 2,TUL2
-507,TH Clone site 2,TUL2
-508,TH Clone site 2,TUL2
-509,TH Clone site 2,TUL2
-51,Stiles Ranch,STI
-510,TH Clone site 2,TUL2
-511,TH Clone site 2,TUL2
-512,TH Clone site 2,TUL2
-513,TH Clone site 2,TUL2
-514,TH Clone site 2,TUL2
-515,TH Clone site 2,TUL2
-516,TH Clone site 2,TUL2
-517,TH Clone site 2,TUL2
-518,TH Clone site 2,TUL2
-519,TH Clone site 2,TUL2
-52,Stiles Ranch,STI
-520,TH Clone site 2,TUL2
+507,TH Clone site 3,TUL2
+508,TH Clone site 3,TUL2
+509,TH Clone site 3,TUL2
+510,TH Clone site 3,TUL2
+511,TH Clone site 3,TUL2
+512,TH Clone site 3,TUL2
+513,TH Clone site 3,TUL2
+514,TH Clone site 3,TUL2
+515,TH Clone site 3,TUL2
+516,TH Clone site 3,TUL2
+517,TH Clone site 3,TUL2
+518,TH Clone site 3,TUL2
+519,TH Clone site 3,TUL2
+520,TH Clone site 3,TUL2
 521,Richmond Ranch Lone Coffee berry Seep,RIC
 522,Richmond Ranch ,RIC
 523,Richmond Ranch ,RIC
@@ -481,7 +524,6 @@ DU#,Population Name,Population Code
 527,Richmond Ranch ,RIC
 528,Richmond Ranch ,RIC
 529,Richmond Ranch ,RIC
-53,Stiles Ranch,STI
 530,Richmond Ranch ,RIC
 531,Richmond Ranch ,RIC
 532,Richmond Ranch ,RIC
@@ -492,7 +534,6 @@ DU#,Population Name,Population Code
 537,Richmond Ranch ,RIC
 538,Richmond Ranch ,RIC
 539,Richmond Ranch ,RIC
-54,Stiles Ranch,STI
 540,Richmond Ranch ,RIC
 541,Richmond Ranch ,RIC
 542,Richmond Ranch ,RIC
@@ -503,7 +544,6 @@ DU#,Population Name,Population Code
 547,Richmond Ranch ,RIC
 548,Richmond Ranch ,RIC
 549,Richmond Ranch ,RIC
-55,Stiles Ranch,STI
 550,Richmond Ranch ,RIC
 551,Richmond Ranch ,RIC
 552,Richmond Ranch ,RIC
@@ -514,7 +554,6 @@ DU#,Population Name,Population Code
 557,Richmond Ranch ,RIC
 558,Richmond Ranch ,RIC
 559,Richmond Ranch ,RIC
-56,Stiles Ranch,STI
 560,Richmond Ranch ,RIC
 561,Redwood Gulch ,CY_RED
 562,Redwood Gulch ,CY_RED
@@ -525,7 +564,6 @@ DU#,Population Name,Population Code
 567,Redwood Gulch ,CY_RED
 568,Redwood Gulch ,CY_RED
 569,Redwood Gulch ,CY_RED
-57,Stiles Ranch,STI
 570,Redwood Gulch ,CY_RED
 571,Redwood Gulch ,CY_RED
 572,Redwood Gulch ,CY_RED
@@ -534,7 +572,6 @@ DU#,Population Name,Population Code
 577,Below Green Lake,CY_BGL
 578,Below Green Lake,CY_BGL
 579,Oak Glen,CYPU_OAKG
-58,Stiles Ranch,STI
 583,Madonna Inn,ABAB_MAD
 584,Madonna Inn,ABAB_MAD
 585,Madonna Inn,ABAB_MAD
@@ -542,7 +579,6 @@ DU#,Population Name,Population Code
 587,Madonna Inn,ABAB_MAD
 588,Madonna Inn,ABAB_MAD
 589,Madonna Inn,ABAB_MAD
-59,Stiles Ranch,STI
 590,Madonna Inn,ABAB_MAD
 591,Madonna Inn,ABAB_MAD
 592,Madonna Inn,ABAB_MAD
@@ -553,18 +589,16 @@ DU#,Population Name,Population Code
 597,Madonna Inn,ABAB_MAD
 598,Madonna Inn,ABAB_MAD
 599,Julian,ABAB_JUL
-60,Stiles Ranch,STI
 600,Julian,ABAB_JUL
 601,Julian,ABAB_JUL
-602,Baldwin lake,ABAF_BAL
-603,Baldwin lake,ABAF_BAL
-604,Baldwin lake,ABAF_BAL
+602,Baldwin Lake,ABAF_BAL
+603,Baldwin Lake,ABAF_BAL
+604,Baldwin Lake,ABAF_BAL
 605,Castle Rock Falls,CY_CAS
 606,Castle Rock Falls,CY_CAS
 607,Castle Rock Falls,CY_CAS
 608,Castle Rock Falls,CY_CAS
 609,Castle Rock Falls,CY_CAS
-61,Stiles Ranch,STI
 610,Castle Rock Falls,CY_CAS
 611,Castle Rock Falls,CY_CAS
 612,Hick's Road North,CY_HICN
@@ -575,7 +609,6 @@ DU#,Population Name,Population Code
 617,Hick's Road North,CY_HICN
 618,Hick's Road North,CY_HICN
 619,Hick's Road North,CY_HICN
-62,Stiles Ranch,STI
 620,Richmond Ranch ,RIC
 621,Richmond Ranch ,RIC
 622,Richmond Ranch ,RIC
@@ -586,7 +619,6 @@ DU#,Population Name,Population Code
 627,Quicklsilver SE Mine Hill Tr. #2,QUI2
 628,Quicklsilver SE Mine Hill Tr. #2,QUI2
 629,Quicklsilver SE Mine Hill Tr. #2,QUI2
-63,Stiles Ranch,STI
 630,Quicklsilver SE Mine Hill Tr. #2,QUI2
 631,Quicklsilver SE Mine Hill Tr. #2,QUI2
 632,Quicklsilver SE Mine Hill Tr. #2,QUI2
@@ -597,7 +629,6 @@ DU#,Population Name,Population Code
 637,Quicklsilver SE Mine Hill Tr. #2,QUI2
 638,Quicklsilver SE Mine Hill Tr. #2,QUI2
 639,Quicklsilver SE Mine Hill Tr. #2,QUI2
-64,Dana Rock ,DAN
 640,Quicklsilver SE Mine Hill Tr. #2,QUI2
 641,Quicklsilver SE Mine Hill Tr. #2,QUI2
 642,Quicklsilver SE Mine Hill Tr. #2,QUI2
@@ -608,7 +639,6 @@ DU#,Population Name,Population Code
 647,Quicklsilver SE Mine Hill Tr. #2,QUI2
 648,Quicklsilver SE Mine Hill Tr. #1,QUI1
 649,Quicklsilver SE Mine Hill Tr. #1,QUI1
-65,Dana Rock ,DAN
 650,Quicklsilver SE Mine Hill Tr. #1,QUI1
 651,Quicklsilver SE Mine Hill Tr. #1,QUI1
 652,Quicklsilver SE Mine Hill Tr. #1,QUI1
@@ -619,7 +649,6 @@ DU#,Population Name,Population Code
 657,Quicklsilver SE Mine Hill Tr. #1,QUI1
 658,Quicklsilver SE Mine Hill Tr. #1,QUI1
 659,Quicklsilver SE Mine Hill Tr. #1,QUI1
-66,Dana Rock ,DAN
 660,Quicklsilver SE Mine Hill Tr. #1,QUI1
 661,Quicklsilver SE Mine Hill Tr. #1,QUI1
 662,Quicklsilver SE Mine Hill Tr. #1,QUI1
@@ -629,10 +658,8 @@ DU#,Population Name,Population Code
 667,Hicks & Woods Rd.,CY_WOO
 668,Hicks & Woods Rd.,CY_WOO
 669,Hicks & Woods Rd.,CY_WOO
-67,Dana Rock ,DAN
 675,Hicks & Woods Rd.,CY_WOO
 676,Hicks & Woods Rd.,CY_WOO
-68,Dana Rock ,DAN
 680,Hicks & Woods Rd.,CY_WOO
 683,Hunting Hollow,CY_HUN
 684,Hunting Hollow,CY_HUN
@@ -641,7 +668,6 @@ DU#,Population Name,Population Code
 687,Hunting Hollow,CY_HUN
 688,Hunting Hollow,CY_HUN
 689,Hunting Hollow,CY_HUN
-69,Dana Rock ,DAN
 690,Hunting Hollow,CY_HUN
 691,Hunting Hollow,CY_HUN
 692,Hunting Hollow,CY_HUN
@@ -652,8 +678,6 @@ DU#,Population Name,Population Code
 697,Hunting Hollow,CY_HUN
 698,Hunting Hollow,CY_HUN
 699,Hunting Hollow,CY_HUN
-7,Rancho San Vicente,RSV
-70,Dana Rock ,DAN
 700,Hunting Hollow,CY_HUN
 701,Hunting Hollow,CY_HUN
 702,Hunting Hollow,CY_HUN
@@ -664,7 +688,6 @@ DU#,Population Name,Population Code
 707,Communication Hill,COM
 708,Communication Hill,COM
 709,Communication Hill,COM
-71,Dana Rock ,DAN
 710,Communication Hill,COM
 711,Communication Hill,COM
 712,Communication Hill,COM
@@ -675,7 +698,6 @@ DU#,Population Name,Population Code
 717,Silver Creek Valley Rd. + Razorback + water tower,SILR
 718,Silver Creek Valley Rd. + Razorback + water tower,SILR
 719,Silver Creek Valley Rd. + Razorback + water tower,SILR
-72,Dana Rock ,DAN
 720,Silver Creek Valley Rd. + Razorback + water tower,SILR
 721,Silver Creek Valley Rd. + Razorback + water tower,SILR
 722,Silver Creek Valley Rd. + Razorback + water tower,SILR
@@ -686,7 +708,6 @@ DU#,Population Name,Population Code
 727,Silver Creek Valley Rd. + Razorback + water tower,SILR
 728,Silver Creek Valley Rd. + Razorback + water tower,SILR
 729,Silver Creek Valley Rd. + Razorback + water tower,SILR
-73,Dana Rock ,DAN
 730,Silver Creek Valley Rd. + Razorback + water tower,SILR
 731,Silver Creek Valley Rd. + Razorback + water tower,SILR
 732,Silver Creek Valley Rd. + Razorback + water tower,SILR
@@ -697,7 +718,6 @@ DU#,Population Name,Population Code
 737,Boulder Ridge,CY_BOU
 738,Boulder Ridge,CY_BOU
 739,Boulder Ridge,CY_BOU
-74,Dana Rock ,DAN
 740,Boulder Ridge,CY_BOU
 741,Boulder Ridge,CY_BOU
 742,Boulder Ridge,CY_BOU
@@ -708,7 +728,6 @@ DU#,Population Name,Population Code
 747,Boulder Ridge,CY_BOU
 748,Boulder Ridge,CY_BOU
 749,Boulder Ridge,CY_BOU
-75,Dana Rock ,DAN
 750,Boulder Ridge,CY_BOU
 751,Boulder Ridge,CY_BOU
 752,Boulder Ridge,CY_BOU
@@ -719,7 +738,6 @@ DU#,Population Name,Population Code
 757,Hicks Rd. South,CY_HICS
 758,Hicks Rd. South,CY_HICS
 759,Hicks Rd. South,CY_HICS
-76,Dana Rock ,DAN
 760,Hicks Rd. South,CY_HICS
 761,Hicks Rd. South,CY_HICS
 762,Hicks Rd. South,CY_HICS
@@ -730,7 +748,6 @@ DU#,Population Name,Population Code
 767,Los Alanitos Dam,CY_ALA
 768,Los Alanitos Dam,CY_ALA
 769,Los Alanitos Dam,CY_ALA
-77,Dana Rock ,DAN
 770,Horse Canyon (SLO),ABMU_HOR
 771,Horse Canyon (SLO),ABMU_HOR
 772,Horse Canyon (SLO),ABMU_HOR
@@ -741,36 +758,12 @@ DU#,Population Name,Population Code
 777,Horse Canyon (SLO),ABMU_HOR
 778,Horse Canyon (SLO),ABMU_HOR
 779,Horse Canyon (SLO),ABMU_HOR
-78,Dana Rock ,DAN
 780,San Bernardino Creek Road,ABBE_BERN
 781,San Bernardino Creek Road,ABBE_BERN
 782,San Bernardino Creek Road,ABBE_BERN
 783,San Bernardino Creek Road,ABBE_BERN
 784,San Bernardino Creek Road,ABBE_BERN
 785,San Bernardino Creek Road,ABBE_BERN
-79,Dana Rock ,DAN
-8,Dude Rock,DUD
-80,Dana Rock ,DAN
-81,Dana Rock ,DAN
-82,Dana Rock ,DAN
-83,Dana Rock ,DAN
-84,Rancho San Vicente,RSV
-85,Rancho San Vicente,RSV
-86,Rancho San Vicente,RSV
-87,Rancho San Vicente,RSV
-88,Rancho San Vicente,RSV
-89,Rancho San Vicente,RSV
-9,Baird Ridgeline ,BAI
-90,Rancho San Vicente,RSV
-91,Rancho San Vicente,RSV
-92,Rancho San Vicente,RSV
-93,Rancho San Vicente,RSV
-94,Rancho San Vicente,RSV
-95,Rancho San Vicente,RSV
-96,Rancho San Vicente,RSV
-97,Rancho San Vicente,RSV
-98,Rancho San Vicente,RSV
-99,Rancho San Vicente,RSV
 794,Rancho Canada del Oro,RCDO
 795,Dude Rock,DUD
 797,Rancho Canada del Oro,RCDO
@@ -966,7 +959,7 @@ DU#,Population Name,Population Code
 1001,Oak Leaf Dr. ,OAKL
 1002,Oak Leaf Dr. ,OAKL
 1003,Oak Leaf Dr. ,OAKL
-1004,Dude Rock,DUD
+1004,Dude Rock ,DUD
 1005,Uvas Park,CY_UVAP
 1006,Uvas Park,CY_UVAP
 1007,Uvas Park,CY_UVAP

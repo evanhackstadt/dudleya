@@ -1,8 +1,478 @@
 [
   {
+    "DU#": "1",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "4A",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "7",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "8",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "9",
+    "Code": "BAI",
+    "Population": "Baird Ridgeline"
+  },
+  {
     "DU#": "10",
     "Code": "CY_UVAC",
     "Population": "Little Uvas Creek"
+  },
+  {
+    "DU#": "11",
+    "Code": "CY_LGC",
+    "Population": "Los Gatos Creek"
+  },
+  {
+    "DU#": "12",
+    "Code": "CY_UVAC",
+    "Population": "Little Uvas Creek"
+  },
+  {
+    "DU#": "13",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "14",
+    "Code": "CY_SIE",
+    "Population": "Sierra Azule"
+  },
+  {
+    "DU#": "15",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "16",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "17",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "18",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "19",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "20",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "21",
+    "Code": "CY_SIE",
+    "Population": "Sierra Azule"
+  },
+  {
+    "DU#": "22",
+    "Code": "CY_UVAC",
+    "Population": "Little Uvas Creek"
+  },
+  {
+    "DU#": "23",
+    "Code": "CROM",
+    "Population": "Crosp Mid-Elev. Transect"
+  },
+  {
+    "DU#": "24",
+    "Code": "CY_UVAC",
+    "Population": "Little Uvas Creek"
+  },
+  {
+    "DU#": "25",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "26",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "27",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "28",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "29",
+    "Code": "CY_UVAC",
+    "Population": "Little Uvas Creek"
+  },
+  {
+    "DU#": "30",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "31",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "32",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "33",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "34",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "35",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "36",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "37",
+    "Code": "CY_SIE",
+    "Population": "Sierra Azule"
+  },
+  {
+    "DU#": "38",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "39",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "40",
+    "Code": "DUD",
+    "Population": "Dude Rock"
+  },
+  {
+    "DU#": "41",
+    "Code": "CY_UVAC",
+    "Population": "Little Uvas Creek"
+  },
+  {
+    "DU#": "42",
+    "Code": "TUL2",
+    "Population": "\"Dud Tulare Hill-2\""
+  },
+  {
+    "DU#": "43",
+    "Code": "DUD",
+    "Population": "Dude Rock (24-261 color)"
+  },
+  {
+    "DU#": "44",
+    "Code": "CROM",
+    "Population": "Crosp Mid-Elev. Transect"
+  },
+  {
+    "DU#": "45",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "46",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "47",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "48",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "49",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "50",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "51",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "52",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "53",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "54",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "55",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "56",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "57",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "58",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "59",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "60",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "61",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "62",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "63",
+    "Code": "STI",
+    "Population": "Stiles Ranch"
+  },
+  {
+    "DU#": "64",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "65",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "66",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "67",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "68",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "69",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "70",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "71",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "72",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "73",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "74",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "75",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "76",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "77",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "78",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "79",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "80",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "81",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "82",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "83",
+    "Code": "DAN",
+    "Population": "Dana Rock"
+  },
+  {
+    "DU#": "84",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "85",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "86",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "87",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "88",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "89",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "90",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "91",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "92",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "93",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "94",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "95",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "96",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "97",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "98",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
+  },
+  {
+    "DU#": "99",
+    "Code": "RSV",
+    "Population": "Rancho San Vicente"
   },
   {
     "DU#": "100",
@@ -55,11 +525,6 @@
     "Population": "O'Connell Ranch Pacheco Pass"
   },
   {
-    "DU#": "11",
-    "Code": "CY_LGC",
-    "Population": "Los Gatos Creek"
-  },
-  {
     "DU#": "110",
     "Code": "OCO",
     "Population": "O'Connell Ranch Pacheco Pass"
@@ -108,11 +573,6 @@
     "DU#": "119",
     "Code": "OCO",
     "Population": "O'Connell Ranch Pacheco Pass"
-  },
-  {
-    "DU#": "12",
-    "Code": "CY_UVAC",
-    "Population": "Little Uvas Creek"
   },
   {
     "DU#": "120",
@@ -165,11 +625,6 @@
     "Population": "Little Uvas Road"
   },
   {
-    "DU#": "13",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
     "DU#": "130",
     "Code": "CY_UVAR",
     "Population": "Little Uvas Road"
@@ -218,11 +673,6 @@
     "DU#": "139",
     "Code": "MALR",
     "Population": "Malech Ranch"
-  },
-  {
-    "DU#": "14",
-    "Code": "CY_SIE",
-    "Population": "Sierra Azule"
   },
   {
     "DU#": "140",
@@ -275,11 +725,6 @@
     "Population": "Fremont Peak"
   },
   {
-    "DU#": "15",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
     "DU#": "150",
     "Code": "LA_FRE",
     "Population": "Fremont Peak"
@@ -328,11 +773,6 @@
     "DU#": "159",
     "Code": "QUIN",
     "Population": "Quicksilver NE"
-  },
-  {
-    "DU#": "16",
-    "Code": "DUD",
-    "Population": "Dude Rock"
   },
   {
     "DU#": "160",
@@ -385,11 +825,6 @@
     "Population": "Quicksilver NE"
   },
   {
-    "DU#": "17",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
     "DU#": "170",
     "Code": "QUIN",
     "Population": "Quicksilver NE"
@@ -438,11 +873,6 @@
     "DU#": "179",
     "Code": "DOV",
     "Population": "Dove Road"
-  },
-  {
-    "DU#": "18",
-    "Code": "DUD",
-    "Population": "Dude Rock"
   },
   {
     "DU#": "180",
@@ -495,11 +925,6 @@
     "Population": "Crosp South End"
   },
   {
-    "DU#": "19",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
-  },
-  {
     "DU#": "190",
     "Code": "CROS",
     "Population": "Crosp South End"
@@ -548,16 +973,6 @@
     "DU#": "199",
     "Code": "CROS",
     "Population": "Crosp South End"
-  },
-  {
-    "DU#": "1A",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "20",
-    "Code": "DUD",
-    "Population": "Dude Rock"
   },
   {
     "DU#": "200",
@@ -610,11 +1025,6 @@
     "Population": "Malech Vista"
   },
   {
-    "DU#": "21",
-    "Code": "CY_SIE",
-    "Population": "Sierra Azule"
-  },
-  {
     "DU#": "210",
     "Code": "MALV",
     "Population": "Malech Vista"
@@ -663,11 +1073,6 @@
     "DU#": "219",
     "Code": "MALV",
     "Population": "Malech Vista"
-  },
-  {
-    "DU#": "22",
-    "Code": "CY_UVAC",
-    "Population": "Little Uvas Creek"
   },
   {
     "DU#": "220",
@@ -720,11 +1125,6 @@
     "Population": "Baird Ridgeline"
   },
   {
-    "DU#": "23",
-    "Code": "CROM",
-    "Population": "Crosp Mid-Elev. Transect"
-  },
-  {
     "DU#": "230",
     "Code": "BAI",
     "Population": "Baird Ridgeline"
@@ -773,11 +1173,6 @@
     "DU#": "239",
     "Code": "BAI",
     "Population": "Baird Ridgeline"
-  },
-  {
-    "DU#": "24",
-    "Code": "CY_UVAC",
-    "Population": "Little Uvas Creek"
   },
   {
     "DU#": "240",
@@ -830,11 +1225,6 @@
     "Population": "Tulare PGE Rd."
   },
   {
-    "DU#": "25",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
     "DU#": "250",
     "Code": "TULPG",
     "Population": "Tulare PGE Rd."
@@ -883,11 +1273,6 @@
     "DU#": "259",
     "Code": "TULPG",
     "Population": "Tulare PGE Rd."
-  },
-  {
-    "DU#": "26",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
   },
   {
     "DU#": "260",
@@ -940,11 +1325,6 @@
     "Population": "Tilton Ranch Road"
   },
   {
-    "DU#": "27",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
     "DU#": "270",
     "Code": "TIL",
     "Population": "Tilton Ranch Road"
@@ -993,11 +1373,6 @@
     "DU#": "279",
     "Code": "TIL",
     "Population": "Tilton Ranch Road"
-  },
-  {
-    "DU#": "28",
-    "Code": "DUD",
-    "Population": "Dude Rock"
   },
   {
     "DU#": "280",
@@ -1050,11 +1425,6 @@
     "Population": "Dude Sup Rock"
   },
   {
-    "DU#": "29",
-    "Code": "CY_UVAC",
-    "Population": "Little Uvas Creek"
-  },
-  {
     "DU#": "290",
     "Code": "DUD",
     "Population": "Dude Sup Rock"
@@ -1103,11 +1473,6 @@
     "DU#": "299",
     "Code": "DUD",
     "Population": "Dude Sup Rock"
-  },
-  {
-    "DU#": "30",
-    "Code": "DUD",
-    "Population": "Dude Rock"
   },
   {
     "DU#": "300",
@@ -1160,11 +1525,6 @@
     "Population": "Tulare Hill NW Parks"
   },
   {
-    "DU#": "31",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
-  },
-  {
     "DU#": "310",
     "Code": "TULP",
     "Population": "Tulare Hill NW Parks"
@@ -1213,11 +1573,6 @@
     "DU#": "319",
     "Code": "TULP",
     "Population": "Tulare Hill NW Parks"
-  },
-  {
-    "DU#": "32",
-    "Code": "DUD",
-    "Population": "Dude Rock"
   },
   {
     "DU#": "320",
@@ -1320,21 +1675,6 @@
     "Population": "Tulare Mec"
   },
   {
-    "DU#": "33A",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "33B",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "34",
-    "Code": "SILG",
-    "Population": "Silver Creek Golf"
-  },
-  {
     "DU#": "340",
     "Code": "TULM",
     "Population": "Tulare Mec"
@@ -1381,11 +1721,6 @@
   },
   {
     "DU#": "349",
-    "Code": "SILG",
-    "Population": "Silver Creek Golf"
-  },
-  {
-    "DU#": "35",
     "Code": "SILG",
     "Population": "Silver Creek Golf"
   },
@@ -1440,11 +1775,6 @@
     "Population": "Silver Creek Golf"
   },
   {
-    "DU#": "36",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
     "DU#": "360",
     "Code": "SILG",
     "Population": "Silver Creek Golf"
@@ -1493,11 +1823,6 @@
     "DU#": "369",
     "Code": "KIRT",
     "Population": "KC Transect"
-  },
-  {
-    "DU#": "37",
-    "Code": "CY_SIE",
-    "Population": "Sierra Azule"
   },
   {
     "DU#": "370",
@@ -1600,46 +1925,6 @@
     "Population": "Crosp Bench"
   },
   {
-    "DU#": "38A",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "38B",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "38C",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "38D",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "38E",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "38F",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "38G",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "39",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
     "DU#": "390",
     "Code": "CROB",
     "Population": "Crosp Bench"
@@ -1677,137 +1962,122 @@
   {
     "DU#": "397",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "398",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "399",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
-  },
-  {
-    "DU#": "40",
-    "Code": "DUD",
-    "Population": "Dude Rock"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "400",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "401",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "402",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "403",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "404",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "405",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "406",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "407",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "408",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "409",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
-  },
-  {
-    "DU#": "41",
-    "Code": "CY_UVAC",
-    "Population": "Little Uvas Creek"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "410",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "411",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "412",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "413",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "414",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "415",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "416",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "417",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "418",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "419",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
-  },
-  {
-    "DU#": "42",
-    "Code": "TUL2",
-    "Population": "\"Dud Tulare Hill-2\""
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "420",
     "Code": "CROT",
-    "Population": "CR (Dsp.) Transect"
+    "Population": "CR (OSP) Transect"
   },
   {
     "DU#": "421",
@@ -1853,11 +2123,6 @@
     "DU#": "429",
     "Code": "KIRN",
     "Population": "Kirby N. Rd. Canyon"
-  },
-  {
-    "DU#": "43",
-    "Code": "DUD",
-    "Population": "Dude Rock (24-261 color)"
   },
   {
     "DU#": "430",
@@ -1910,11 +2175,6 @@
     "Population": "Kirby N. Rd. Canyon"
   },
   {
-    "DU#": "44",
-    "Code": "CROM",
-    "Population": "Crosp Mid-Elev. Transect"
-  },
-  {
     "DU#": "440",
     "Code": "KIRN",
     "Population": "Kirby N. Rd. Canyon"
@@ -1963,11 +2223,6 @@
     "DU#": "449",
     "Code": "CY_SIE",
     "Population": "Sierra Azule"
-  },
-  {
-    "DU#": "45",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
   },
   {
     "DU#": "450",
@@ -2020,11 +2275,6 @@
     "Population": "TH- Transect"
   },
   {
-    "DU#": "46",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
-  },
-  {
     "DU#": "460",
     "Code": "TULT",
     "Population": "TH- Transect"
@@ -2075,11 +2325,6 @@
     "Population": "TH- Transect"
   },
   {
-    "DU#": "47",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
-  },
-  {
     "DU#": "470",
     "Code": "TULT",
     "Population": "TH- Transect"
@@ -2126,83 +2371,73 @@
   },
   {
     "DU#": "479",
-    "Code": "TULT",
-    "Population": "TH- Transect"
-  },
-  {
-    "DU#": "48",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "480",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "481",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "482",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "483",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "484",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "485",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "486",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "487",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "488",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "489",
-    "Code": "TULT",
-    "Population": "TH- Transect"
-  },
-  {
-    "DU#": "49",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "490",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "491",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "492",
-    "Code": "TULT",
-    "Population": "TH- Transect"
+    "Code": "TUL2",
+    "Population": "TH Clone site 1"
   },
   {
     "DU#": "493",
@@ -2238,16 +2473,6 @@
     "DU#": "499",
     "Code": "TUL2",
     "Population": "TH Clone site 2"
-  },
-  {
-    "DU#": "4A",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "50",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
   },
   {
     "DU#": "500",
@@ -2287,82 +2512,72 @@
   {
     "DU#": "507",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "508",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "509",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
-  },
-  {
-    "DU#": "51",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "510",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "511",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "512",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "513",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "514",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "515",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "516",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "517",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "518",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "519",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
-  },
-  {
-    "DU#": "52",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "520",
     "Code": "TUL2",
-    "Population": "TH Clone site 2"
+    "Population": "TH Clone site 3"
   },
   {
     "DU#": "521",
@@ -2408,11 +2623,6 @@
     "DU#": "529",
     "Code": "RIC",
     "Population": "Richmond Ranch"
-  },
-  {
-    "DU#": "53",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
   },
   {
     "DU#": "530",
@@ -2465,11 +2675,6 @@
     "Population": "Richmond Ranch"
   },
   {
-    "DU#": "54",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
-  },
-  {
     "DU#": "540",
     "Code": "RIC",
     "Population": "Richmond Ranch"
@@ -2518,11 +2723,6 @@
     "DU#": "549",
     "Code": "RIC",
     "Population": "Richmond Ranch"
-  },
-  {
-    "DU#": "55",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
   },
   {
     "DU#": "550",
@@ -2575,11 +2775,6 @@
     "Population": "Richmond Ranch"
   },
   {
-    "DU#": "56",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
-  },
-  {
     "DU#": "560",
     "Code": "RIC",
     "Population": "Richmond Ranch"
@@ -2630,11 +2825,6 @@
     "Population": "Redwood Gulch"
   },
   {
-    "DU#": "57",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
-  },
-  {
     "DU#": "570",
     "Code": "CY_RED",
     "Population": "Redwood Gulch"
@@ -2675,11 +2865,6 @@
     "Population": "Oak Glen"
   },
   {
-    "DU#": "58",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
-  },
-  {
     "DU#": "583",
     "Code": "ABAB_MAD",
     "Population": "Madonna Inn"
@@ -2713,11 +2898,6 @@
     "DU#": "589",
     "Code": "ABAB_MAD",
     "Population": "Madonna Inn"
-  },
-  {
-    "DU#": "59",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
   },
   {
     "DU#": "590",
@@ -2770,11 +2950,6 @@
     "Population": "Julian"
   },
   {
-    "DU#": "60",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
-  },
-  {
     "DU#": "600",
     "Code": "ABAB_JUL",
     "Population": "Julian"
@@ -2787,17 +2962,17 @@
   {
     "DU#": "602",
     "Code": "ABAF_BAL",
-    "Population": "Baldwin lake"
+    "Population": "Baldwin Lake"
   },
   {
     "DU#": "603",
     "Code": "ABAF_BAL",
-    "Population": "Baldwin lake"
+    "Population": "Baldwin Lake"
   },
   {
     "DU#": "604",
     "Code": "ABAF_BAL",
-    "Population": "Baldwin lake"
+    "Population": "Baldwin Lake"
   },
   {
     "DU#": "605",
@@ -2823,11 +2998,6 @@
     "DU#": "609",
     "Code": "CY_CAS",
     "Population": "Castle Rock Falls"
-  },
-  {
-    "DU#": "61",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
   },
   {
     "DU#": "610",
@@ -2880,11 +3050,6 @@
     "Population": "Hick's Road North"
   },
   {
-    "DU#": "62",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
-  },
-  {
     "DU#": "620",
     "Code": "RIC",
     "Population": "Richmond Ranch"
@@ -2933,11 +3098,6 @@
     "DU#": "629",
     "Code": "QUI2",
     "Population": "Quicklsilver SE Mine Hill Tr. #2"
-  },
-  {
-    "DU#": "63",
-    "Code": "STI",
-    "Population": "Stiles Ranch"
   },
   {
     "DU#": "630",
@@ -2990,11 +3150,6 @@
     "Population": "Quicklsilver SE Mine Hill Tr. #2"
   },
   {
-    "DU#": "64",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
     "DU#": "640",
     "Code": "QUI2",
     "Population": "Quicklsilver SE Mine Hill Tr. #2"
@@ -3043,11 +3198,6 @@
     "DU#": "649",
     "Code": "QUI1",
     "Population": "Quicklsilver SE Mine Hill Tr. #1"
-  },
-  {
-    "DU#": "65",
-    "Code": "DAN",
-    "Population": "Dana Rock"
   },
   {
     "DU#": "650",
@@ -3100,11 +3250,6 @@
     "Population": "Quicklsilver SE Mine Hill Tr. #1"
   },
   {
-    "DU#": "66",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
     "DU#": "660",
     "Code": "QUI1",
     "Population": "Quicklsilver SE Mine Hill Tr. #1"
@@ -3150,11 +3295,6 @@
     "Population": "Hicks & Woods Rd."
   },
   {
-    "DU#": "67",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
     "DU#": "675",
     "Code": "CY_WOO",
     "Population": "Hicks & Woods Rd."
@@ -3163,11 +3303,6 @@
     "DU#": "676",
     "Code": "CY_WOO",
     "Population": "Hicks & Woods Rd."
-  },
-  {
-    "DU#": "68",
-    "Code": "DAN",
-    "Population": "Dana Rock"
   },
   {
     "DU#": "680",
@@ -3208,11 +3343,6 @@
     "DU#": "689",
     "Code": "CY_HUN",
     "Population": "Hunting Hollow"
-  },
-  {
-    "DU#": "69",
-    "Code": "DAN",
-    "Population": "Dana Rock"
   },
   {
     "DU#": "690",
@@ -3265,16 +3395,6 @@
     "Population": "Hunting Hollow"
   },
   {
-    "DU#": "7",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "70",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
     "DU#": "700",
     "Code": "CY_HUN",
     "Population": "Hunting Hollow"
@@ -3323,11 +3443,6 @@
     "DU#": "709",
     "Code": "COM",
     "Population": "Communication Hill"
-  },
-  {
-    "DU#": "71",
-    "Code": "DAN",
-    "Population": "Dana Rock"
   },
   {
     "DU#": "710",
@@ -3380,11 +3495,6 @@
     "Population": "Silver Creek Valley Rd. + Razorback + water tower"
   },
   {
-    "DU#": "72",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
     "DU#": "720",
     "Code": "SILR",
     "Population": "Silver Creek Valley Rd. + Razorback + water tower"
@@ -3433,11 +3543,6 @@
     "DU#": "729",
     "Code": "SILR",
     "Population": "Silver Creek Valley Rd. + Razorback + water tower"
-  },
-  {
-    "DU#": "73",
-    "Code": "DAN",
-    "Population": "Dana Rock"
   },
   {
     "DU#": "730",
@@ -3490,11 +3595,6 @@
     "Population": "Boulder Ridge"
   },
   {
-    "DU#": "74",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
     "DU#": "740",
     "Code": "CY_BOU",
     "Population": "Boulder Ridge"
@@ -3543,11 +3643,6 @@
     "DU#": "749",
     "Code": "CY_BOU",
     "Population": "Boulder Ridge"
-  },
-  {
-    "DU#": "75",
-    "Code": "DAN",
-    "Population": "Dana Rock"
   },
   {
     "DU#": "750",
@@ -3600,11 +3695,6 @@
     "Population": "Hicks Rd. South"
   },
   {
-    "DU#": "76",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
     "DU#": "760",
     "Code": "CY_HICS",
     "Population": "Hicks Rd. South"
@@ -3653,11 +3743,6 @@
     "DU#": "769",
     "Code": "CY_ALA",
     "Population": "Los Alanitos Dam"
-  },
-  {
-    "DU#": "77",
-    "Code": "DAN",
-    "Population": "Dana Rock"
   },
   {
     "DU#": "770",
@@ -3710,11 +3795,6 @@
     "Population": "Horse Canyon (SLO)"
   },
   {
-    "DU#": "78",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
     "DU#": "780",
     "Code": "ABBE_BERN",
     "Population": "San Bernardino Creek Road"
@@ -3743,121 +3823,6 @@
     "DU#": "785",
     "Code": "ABBE_BERN",
     "Population": "San Bernardino Creek Road"
-  },
-  {
-    "DU#": "79",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
-    "DU#": "8",
-    "Code": "DUD",
-    "Population": "Dude Rock"
-  },
-  {
-    "DU#": "80",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
-    "DU#": "81",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
-    "DU#": "82",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
-    "DU#": "83",
-    "Code": "DAN",
-    "Population": "Dana Rock"
-  },
-  {
-    "DU#": "84",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "85",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "86",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "87",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "88",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "89",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "9",
-    "Code": "BAI",
-    "Population": "Baird Ridgeline"
-  },
-  {
-    "DU#": "90",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "91",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "92",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "93",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "94",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "95",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "96",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "97",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "98",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
-  },
-  {
-    "DU#": "99",
-    "Code": "RSV",
-    "Population": "Rancho San Vicente"
   },
   {
     "DU#": "794",

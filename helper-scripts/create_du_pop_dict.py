@@ -19,7 +19,7 @@ def main():
 
         fieldnames = {name.strip().lower(): name for name in reader.fieldnames}
 
-        du_key = fieldnames.get("du#") or fieldnames.get("du")
+        du_key = fieldnames.get("du#")
         code_key = (
             fieldnames.get("population code")
             or fieldnames.get("code")

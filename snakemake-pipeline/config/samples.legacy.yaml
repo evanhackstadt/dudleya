@@ -1,4 +1,4 @@
-# /WAVE/projects2/whittalllab/dudleya/snakemake-pipeline/config/legacy/samples.yaml
+# /WAVE/projects2/whittalllab/dudleya/snakemake-pipeline/config/samples.yaml
 # Note: changing the layout of this file might break the update_sample_config.py script
 ref_genome: "/WAVE/projects/whittalllab/dudleya/draft_genome/Dudleya_hifiasm_purged_host_genome.fasta"
 anc_genome: "/WAVE/projects/whittalllab/dudleya/ancestral_genome_Du-14/D_cymosa_consensus.fa.gz"
@@ -879,51 +879,30 @@ samples:
   QUIN_LP_32_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_32_EAMF4_S36_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_32_EAMF4_S36_L001_R2_001.fastq.gz"
-  QUIN_LP_36_EAMFDu-787:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_36_EAMFDu-787_S29_L001_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_36_EAMFDu-787_S29_L001_R2_001.fastq.gz"
   QUIN_LP_37_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_37_MRHS4_S22_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_37_MRHS4_S22_L001_R2_001.fastq.gz"
-  QUIN_LP_39_MRHSDu-788:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_39_MRHSDu-788_S20_L001_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_39_MRHSDu-788_S20_L001_R2_001.fastq.gz"
   QUIN_LP_40_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_40_MRHS7_S21_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_40_MRHS7_S21_L001_R2_001.fastq.gz"
   QUIN_LP_41_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_41_MRHS8_S24_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_41_MRHS8_S24_L001_R2_001.fastq.gz"
-  QUIN_LP_42_MRHSDu-789:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_42_MRHSDu-789_S19_L001_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_42_MRHSDu-789_S19_L001_R2_001.fastq.gz"
   QUIN_LP_43_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_43_SSRJ1_S31_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_43_SSRJ1_S31_L001_R2_001.fastq.gz"
   QUIN_LP_44_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_44_SSRJ4_S33_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_44_SSRJ4_S33_L001_R2_001.fastq.gz"
-  QUIN_LP_45_SSRJDu-790:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_45_SSRJDu-790_S18_L001_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_45_SSRJDu-790_S18_L001_R2_001.fastq.gz"
-  QUIN_LP_48_SSRJDu-791:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_48_SSRJDu-791_S28_L001_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_48_SSRJDu-791_S28_L001_R2_001.fastq.gz"
   QUIN_LP_52_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_52_CRDC6_S34_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_52_CRDC6_S34_L001_R2_001.fastq.gz"
-  QUIN_LP_54_CRDCDu-793:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_54_CRDCDu-793_S35_L001_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_54_CRDCDu-793_S35_L001_R2_001.fastq.gz"
   QUIN_LP_55_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_55_IFML4_S32_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_55_IFML4_S32_L001_R2_001.fastq.gz"
   QUIN_LP_56_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_56_IFML5_S26_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_56_IFML5_S26_L001_R2_001.fastq.gz"
-  QUIN_LP_57_IFMLDu-787:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_57_IFMLDu-787_S25_L001_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_57_IFMLDu-787_S25_L001_R2_001.fastq.gz"
   QUIN_LP_58_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_58_IFML7_S23_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_58_IFML7_S23_L001_R2_001.fastq.gz"
@@ -933,9 +912,6 @@ samples:
   QUIN_LP_5_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_5_SSRJ7_S10_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_5_SSRJ7_S10_L001_R2_001.fastq.gz"
-  QUIN_LP_60_IFMLDu-791:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_60_IFMLDu-791_S37_L001_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_60_IFMLDu-791_S37_L001_R2_001.fastq.gz"
   QUIN_LP_61_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_61_CRDC1_S39_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_61_CRDC1_S39_L001_R2_001.fastq.gz"
@@ -951,28 +927,19 @@ samples:
   QUIN_LP_65_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_65_CRDC8_S42_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_65_CRDC8_S42_L001_R2_001.fastq.gz"
-  QUIN_LP_66_CRDCDu-786:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_66_CRDCDu-786_S38_L001_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_66_CRDCDu-786_S38_L001_R2_001.fastq.gz"
   QUIN_LP_7_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_7_EAMF1_S7_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_7_EAMF1_S7_L001_R2_001.fastq.gz"
   QUIN_LP_8_:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_8_EAMF3_S13_L001_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_biol173/QUIN_LP_8_EAMF3_S13_L001_R2_001.fastq.gz"
-# Added 42 samples above
+# Added 33 samples above
   ABAB_JUL_LP_584_Du-1063:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABAB_JUL_LP_584_Du-1063_S163_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABAB_JUL_LP_584_Du-1063_S163_L006_R2_001.fastq.gz"
-  ABAB_TEH_LP_409_Du-880:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABAB_TEH_LP_409_Du-880_S10_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABAB_TEH_LP_409_Du-880_S10_L006_R2_001.fastq.gz"
   ABAB_TEH_LP_410_Du-881:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABAB_TEH_LP_410_Du-881_S37_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABAB_TEH_LP_410_Du-881_S37_L006_R2_001.fastq.gz"
-  ABAF_BAL2_LP_405_Du-876:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABAF_BAL2_LP_405_Du-876_S19_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABAF_BAL2_LP_405_Du-876_S19_L006_R2_001.fastq.gz"
   ABAF_BAL2_LP_406_Du-877:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABAF_BAL2_LP_406_Du-877_S13_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABAF_BAL2_LP_406_Du-877_S13_L006_R2_001.fastq.gz"
@@ -1009,9 +976,6 @@ samples:
   ABMU_HOR_LP_465_Du-1028:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABMU_HOR_LP_465_Du-1028_S169_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABMU_HOR_LP_465_Du-1028_S169_L006_R2_001.fastq.gz"
-  ABMU_HOR_LP_466_Du-1030:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABMU_HOR_LP_466_Du-1030_S52_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/ABMU_HOR_LP_466_Du-1030_S52_L006_R2_001.fastq.gz"
   AB_COMA_LP_412_Du-883:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/AB_COMA_LP_412_Du-883_S14_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/AB_COMA_LP_412_Du-883_S14_L006_R2_001.fastq.gz"
@@ -1117,9 +1081,6 @@ samples:
   CYCO_PON_LP_582_Du-1060:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/CYCO_PON_LP_582_Du-1060_S154_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/CYCO_PON_LP_582_Du-1060_S154_L006_R2_001.fastq.gz"
-  CYCR_PLU_LP_425_Du-897:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/CYCR_PLU_LP_425_Du-897_S5_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/CYCR_PLU_LP_425_Du-897_S5_L006_R2_001.fastq.gz"
   CYCR_PLU_LP_426_Du-898:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/CYCR_PLU_LP_426_Du-898_S12_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/CYCR_PLU_LP_426_Du-898_S12_L006_R2_001.fastq.gz"
@@ -1231,24 +1192,15 @@ samples:
   HAG2_LP_395_Du-864:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/HAG2_LP_395_Du-864_S25_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/HAG2_LP_395_Du-864_S25_L006_R2_001.fastq.gz"
-  HAG2_LP_396_Du-865:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/HAG2_LP_396_Du-865_S20_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/HAG2_LP_396_Du-865_S20_L006_R2_001.fastq.gz"
   HAG2_LP_397_Du-866:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/HAG2_LP_397_Du-866_S35_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/HAG2_LP_397_Du-866_S35_L006_R2_001.fastq.gz"
-  HAG2_LP_398_Du-869:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/HAG2_LP_398_Du-869_S30_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/HAG2_LP_398_Du-869_S30_L006_R2_001.fastq.gz"
   KIRT_LP_544_Du-374:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/KIRT_LP_544_Du-374_S193_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/KIRT_LP_544_Du-374_S193_L006_R2_001.fastq.gz"
   KIRT_LP_545_Du-375:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/KIRT_LP_545_Du-375_S145_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/KIRT_LP_545_Du-375_S145_L006_R2_001.fastq.gz"
-  KIRT_LP_546_Du-376:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/KIRT_LP_546_Du-376_S172_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/KIRT_LP_546_Du-376_S172_L006_R2_001.fastq.gz"
   KIRT_LP_547_Du-377:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/KIRT_LP_547_Du-377_S166_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/KIRT_LP_547_Du-377_S166_L006_R2_001.fastq.gz"
@@ -1330,9 +1282,6 @@ samples:
   MTM_LP_464_Du-1027:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/MTM_LP_464_Du-1027_S189_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/MTM_LP_464_Du-1027_S189_L006_R2_001.fastq.gz"
-  MUM1_LP_470_Du-1036:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/MUM1_LP_470_Du-1036_S92_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/MUM1_LP_470_Du-1036_S92_L006_R2_001.fastq.gz"
   MUM1_LP_471_Du-1037:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/MUM1_LP_471_Du-1037_S72_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/MUM1_LP_471_Du-1037_S72_L006_R2_001.fastq.gz"
@@ -1477,6 +1426,48 @@ samples:
   TUL2_LP_503_Du-520:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_503_Du-520_S89_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_503_Du-520_S89_L006_R2_001.fastq.gz"
+  TUL2_LP_530_Du-479:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_530_Du-479_S202_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_530_Du-479_S202_L006_R2_001.fastq.gz"
+  TUL2_LP_531_Du-480:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_531_Du-480_S23_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_531_Du-480_S23_L006_R2_001.fastq.gz"
+  TUL2_LP_532_Du-481:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_532_Du-481_S153_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_532_Du-481_S153_L006_R2_001.fastq.gz"
+  TUL2_LP_533_Du-482:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_533_Du-482_S208_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_533_Du-482_S208_L006_R2_001.fastq.gz"
+  TUL2_LP_534_Du-483:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_534_Du-483_S32_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_534_Du-483_S32_L006_R2_001.fastq.gz"
+  TUL2_LP_535_Du-484:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_535_Du-484_S31_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_535_Du-484_S31_L006_R2_001.fastq.gz"
+  TUL2_LP_536_Du-485:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_536_Du-485_S41_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_536_Du-485_S41_L006_R2_001.fastq.gz"
+  TUL2_LP_537_Du-486:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_537_Du-486_S29_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_537_Du-486_S29_L006_R2_001.fastq.gz"
+  TUL2_LP_538_Du-487:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_538_Du-487_S143_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_538_Du-487_S143_L006_R2_001.fastq.gz"
+  TUL2_LP_539_Du-488:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_539_Du-488_S27_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_539_Du-488_S27_L006_R2_001.fastq.gz"
+  TUL2_LP_540_Du-489:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_540_Du-489_S36_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_540_Du-489_S36_L006_R2_001.fastq.gz"
+  TUL2_LP_541_Du-490:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_541_Du-490_S144_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_541_Du-490_S144_L006_R2_001.fastq.gz"
+  TUL2_LP_542_Du-491:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_542_Du-491_S165_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_542_Du-491_S165_L006_R2_001.fastq.gz"
+  TUL2_LP_543_Du-492:
+    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_543_Du-492_S42_L006_R1_001.fastq.gz"
+    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TUL2_LP_543_Du-492_S42_L006_R2_001.fastq.gz"
   TULT_LP_504_Du-452:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_504_Du-452_S47_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_504_Du-452_S47_L006_R2_001.fastq.gz"
@@ -1558,48 +1549,6 @@ samples:
   TULT_LP_529_Du-478:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_529_Du-478_S113_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_529_Du-478_S113_L006_R2_001.fastq.gz"
-  TULT_LP_530_Du-479:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_530_Du-479_S202_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_530_Du-479_S202_L006_R2_001.fastq.gz"
-  TULT_LP_531_Du-480:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_531_Du-480_S23_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_531_Du-480_S23_L006_R2_001.fastq.gz"
-  TULT_LP_532_Du-481:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_532_Du-481_S153_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_532_Du-481_S153_L006_R2_001.fastq.gz"
-  TULT_LP_533_Du-482:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_533_Du-482_S208_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_533_Du-482_S208_L006_R2_001.fastq.gz"
-  TULT_LP_534_Du-483:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_534_Du-483_S32_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_534_Du-483_S32_L006_R2_001.fastq.gz"
-  TULT_LP_535_Du-484:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_535_Du-484_S31_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_535_Du-484_S31_L006_R2_001.fastq.gz"
-  TULT_LP_536_Du-485:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_536_Du-485_S41_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_536_Du-485_S41_L006_R2_001.fastq.gz"
-  TULT_LP_537_Du-486:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_537_Du-486_S29_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_537_Du-486_S29_L006_R2_001.fastq.gz"
-  TULT_LP_538_Du-487:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_538_Du-487_S143_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_538_Du-487_S143_L006_R2_001.fastq.gz"
-  TULT_LP_539_Du-488:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_539_Du-488_S27_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_539_Du-488_S27_L006_R2_001.fastq.gz"
-  TULT_LP_540_Du-489:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_540_Du-489_S36_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_540_Du-489_S36_L006_R2_001.fastq.gz"
-  TULT_LP_541_Du-490:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_541_Du-490_S144_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_541_Du-490_S144_L006_R2_001.fastq.gz"
-  TULT_LP_542_Du-491:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_542_Du-491_S165_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_542_Du-491_S165_L006_R2_001.fastq.gz"
-  TULT_LP_543_Du-492:
-    r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_543_Du-492_S42_L006_R1_001.fastq.gz"
-    r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/TULT_LP_543_Du-492_S42_L006_R2_001.fastq.gz"
   UNK_BAT_LP_375_Du-835:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/UNK_BAT_LP_375_Du-835_S188_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/UNK_BAT_LP_375_Du-835_S188_L006_R2_001.fastq.gz"
@@ -1618,4 +1567,4 @@ samples:
   UNK_ELT_LP_379_Du-840:
     r1: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/UNK_ELT_LP_379_Du-840_S98_L006_R1_001.fastq.gz"
     r2: "/WAVE/datasets/whittalllab/dudleya/raw_reads/raw_reads_summer2026/UNK_ELT_LP_379_Du-840_S98_L006_R2_001.fastq.gz"
-# Added 219 samples above
+# Added 211 samples above

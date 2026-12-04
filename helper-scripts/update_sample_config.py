@@ -2,7 +2,7 @@
 # Whittall Lab Dudleya Genomics
 # December 2025
 
-# NOTE: THIS IS A LEGACY SCRIPT. NEW SAMPLE MANAGEMENT CONTROLLED BY:
+# NOTE: This script is used for building a LEGACY samples.yaml file from 
 #       scripts/make_sample_sheet.py
 #       scripts/sampleinfo.py
 #       config/samples.schema.yaml
