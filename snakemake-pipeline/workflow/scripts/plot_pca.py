@@ -186,8 +186,18 @@ def run(cov_path, info_path, sheet_path, taxa_path, outdir, max_zooms=4, x_pc=1,
 
 if "snakemake" in globals():
     sm = snakemake  # noqa: F821  (injected by Snakemake's script: directive)
+    # plot PC1 vs. PC2
     run(sm.input.cov, sm.input.info, sm.input.sheet, sm.input.taxa,
         os.path.dirname(sm.output.species), getattr(sm.params, "max_zooms", 4))
+    # plot PC1 vs. PC3
+    run(sm.input.cov, sm.input.info, sm.input.sheet, sm.input.taxa,
+        os.path.dirname(sm.output.species), getattr(sm.params, "max_zooms", 4),
+        x_pc = 1, y_pc = 2)
+    # plot PC1 vs. PC4
+    run(sm.input.cov, sm.input.info, sm.input.sheet, sm.input.taxa,
+        os.path.dirname(sm.output.species), getattr(sm.params, "max_zooms", 4),
+        x_pc = 1, y_pc = 4)
+
 elif __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--cov", required=True)
