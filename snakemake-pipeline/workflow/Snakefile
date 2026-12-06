@@ -111,12 +111,16 @@ rule samtools_flagstat:
 
 # ---- Rule 5: Create Population Info ----
 rule create_pop_info:
-    output: info = "results/<name>/info/population.info"
+    output:
+        info = "results/<name>/info/population.info",
+        n_samples = "results/<name>/info/n_samples.txt"
     params: samples = SAMPLES
     run:
         with open(output.info, "w") as f:
             for sample in params.samples:
                 f.write(sample + "\n")
+        with open(output.n_samples, "w") as f:
+            f.write(N_SAMPLES)
 
 
 # ---- Rule 5: Create BAM Filelist
@@ -337,7 +341,7 @@ rule iqtree:
         name = config["output_name"]
     threads: 16
     resources:
-        runtime = 1440,
+        runtime = 2880,     # 48 hours
         mem_mb = lambda wc, input, attempt: attempt * max(6 * input.size_mb, 64000),    # 64GB or scale by input size
         cpus_per_task = lambda wildcards, threads: threads
     shell:
@@ -414,11 +418,43 @@ rule count_sites:
         "zcat {input.mafs} | tail -n +2 | wc -l > {output.n_sites}"
 
 
+NGSDIST_TARGET_SITES = config.get("ngsdist_target_sites", 2_000_000)
+NGSDIST_THINNING_OFFSET = config.get("ngsdist_thinning_offset", 0)     # can be 0 .. k-1 - used for replicate testing
+
+# ---- Rule 16: Thin Beagle File ----
+# Needed for ngsDist due to memory constraints
+rule thin_beagle:
+    input:
+        beagle  = os.path.join(DATA_DIR, "angsd_runs/<name>/population.beagle.gz"),
+        n_sites = "results/<name>/ngsdist/n_sites.txt"
+    output:
+        beagle  = os.path.join(DATA_DIR, "angsd_runs/<name>/population.thinned.beagle.gz"),
+        n_sites = "results/<name>/ngsdist/n_sites_thinned.txt",
+        offset = "results/<name>/ngsdist/thinning_offset.txt"
+    params:
+        target = NGSDIST_TARGET_SITES,
+        offset = NGSDIST_THINNING_OFFSET
+    threads: 4
+    resources:
+        runtime = 240,      # 4 hours
+        mem_mb = 4000,
+        cpus_per_task = lambda wc, threads: threads
+    shell:
+        """
+        N=$(cat {input.n_sites})
+        K=$(( (N + {params.target} - 1) / {params.target} ))
+        [ "$K" -lt 1 ] && K=1
+        zcat {input.beagle} | awk -v k=$K 'NR==1 || (NR-2-{params.offset})%k==0' | pigz -p {threads} > {output.beagle}
+        zcat {output.beagle} | tail -n +2 | wc -l > {output.n_sites}
+        echo {params.offset} > {output.offset}
+        """
+
+
 # ---- Rule 16: ngsDist ----
 
 # Calculate memory needed for ngsDist
-GL_BYTES_PER_SITE_IND = 3 * 8   # 3 probabilities per site per individual
-NGSDIST_OVERHEAD = 1.5      # multiplier for parsing buffers etc.; TUNE THIS AS NEEDED
+GL_BYTES_PER_SITE_IND = 50  # from calibration, max_rss ~= 10000 MB = 1e10 bytes / (1e6 sites * 218 ind) ~= 50
+NGSDIST_OVERHEAD = 1.1      # for safety; overhead considered in max_rss
 NGSDIST_BASE_MB = 2000      # fixed cost
 MAX_NODE_MB = 1800000       # mem nodes have 2 TB ram each, use 1.8 TB ceiling
 
@@ -431,9 +467,9 @@ def ngsdist_mem_mb(wildcards, input, attempt):
 
 rule ngsdist:
     input:
-        beagle = os.path.join(DATA_DIR, "angsd_runs/<name>/population.beagle.gz"),
+        beagle = os.path.join(DATA_DIR, "angsd_runs/<name>/population.thinned.beagle.gz"),
         info = "results/<name>/info/population.info",
-        n_sites = "results/<name>/ngsdist/n_sites.txt"
+        n_sites = "results/<name>/ngsdist/n_sites_thinned.txt"
     output:
         dist = "results/<name>/ngsdist/population.dist",
     params:
@@ -443,7 +479,7 @@ rule ngsdist:
     threads: 32
     resources:
         slurm_partition = "mem",
-        runtime = 1440,      # 24 hours
+        runtime = 720,      # 12 hours
         mem_mb = lambda wc, input, attempt: ngsdist_mem_mb(wc, input, attempt),
         cpus_per_task = lambda wildcards, threads: threads
     shell:
@@ -472,7 +508,7 @@ rule ngsdist:
 rule analyze_ngsdist:
     input:
         dist = "results/<name>/ngsdist/population.dist",
-        info = "results/<name>/info/population.info"
+        sheet = config["sample_sheet"]
     output:
         report = "results/<name>/ngsdist/distance_analysis.txt"
     conda:
