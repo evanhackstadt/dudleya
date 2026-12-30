@@ -111,12 +111,16 @@ rule samtools_flagstat:
 
 # ---- Rule 5: Create Population Info ----
 rule create_pop_info:
-    output: info = "results/<name>/info/population.info"
+    output: 
+        info = "results/<name>/info/population.info",
+        n_samples = "results/<name>/info/n_samples.txt"
     params: samples = SAMPLES
     run:
         with open(output.info, "w") as f:
             for sample in params.samples:
                 f.write(sample + "\n")
+        with open(output.n_samples, "w") as f:
+            f.write(N_SAMPLES)
 
 
 # ---- Rule 5: Create BAM Filelist
@@ -472,7 +476,7 @@ rule ngsdist:
 rule analyze_ngsdist:
     input:
         dist = "results/<name>/ngsdist/population.dist",
-        info = "results/<name>/info/population.info"
+        sheet = config["sample_sheet"]
     output:
         report = "results/<name>/ngsdist/distance_analysis.txt"
     conda:
