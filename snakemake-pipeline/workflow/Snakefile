@@ -120,7 +120,7 @@ rule create_pop_info:
             for sample in params.samples:
                 f.write(sample + "\n")
         with open(output.n_samples, "w") as f:
-            f.write(N_SAMPLES)
+            f.write(str(N_SAMPLES))
 
 
 # ---- Rule 5: Create BAM Filelist

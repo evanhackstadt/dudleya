@@ -192,7 +192,7 @@ if "snakemake" in globals():
     # plot PC1 vs. PC3
     run(sm.input.cov, sm.input.info, sm.input.sheet, sm.input.taxa,
         os.path.dirname(sm.output.species), getattr(sm.params, "max_zooms", 4),
-        x_pc = 1, y_pc = 2)
+        x_pc = 1, y_pc = 3)
     # plot PC1 vs. PC4
     run(sm.input.cov, sm.input.info, sm.input.sheet, sm.input.taxa,
         os.path.dirname(sm.output.species), getattr(sm.params, "max_zooms", 4),
