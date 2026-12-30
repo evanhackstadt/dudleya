@@ -17,8 +17,8 @@ ancestral_genome_Du-14/
 *.out
 *.err
 *.snakemake*
-*.tsv
 *.phy
+benchmarks/
 old-pipeline-testing/
 to-delete-old-pipeline-testing/
 manual-pipeline/
