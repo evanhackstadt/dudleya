@@ -1,3 +1,11 @@
+# Snakefile
+
+# Whole-genome population analysis pipeline
+# Evan Hackstadt, Whittall Lab, Santa Clara University
+
+
+# ================ SETUP ================ #
+
 import os, sys
 import pandas as pd
 from snakemake.utils import validate
@@ -25,6 +33,9 @@ N_SAMPLES = len(SAMPLES)
 # Chromosomes for ANGSD chromosome scatter-gather:
 CHROMS = [line.strip() for line in open(config["chroms_file"]) if line.strip()]
 
+
+# ---- HPC Resources & Output Paths ----
+MAX_NODE_MB = 1800000       # mem nodes have 2 TB RAM; 1.8 TB ceiling
 pathvars:
     name = config["output_name"]
 
@@ -32,12 +43,14 @@ pathvars:
 # ---- Overall Goal: ----
 rule all:
     input:
-        # "results/<name>/tree/tree.png",
-        tree = "results/<name>/tree/population_filtered.contree",    # TEMP pre-viz
-        pca_points = "results/<name>/pca/points.csv",       # plots also generated
+        tree = "results/<name>/tree/population_filtered.contree",
+        pca_points = "results/<name>/pca/pc1_pc2/points.csv",       # plots also generated
         dist = "results/<name>/ngsdist/population.dist",
         dist_stats = "results/<name>/ngsdist/distance_analysis.txt",
         qc = "results/<name>/qc/aggregate_qc.png"
+
+
+# ================ PROCESS INDIVIDUAL READS ================ #
 
 
 # ---- Rule 1: Fastp Filter ----
@@ -120,7 +133,7 @@ rule create_pop_info:
             for sample in params.samples:
                 f.write(sample + "\n")
         with open(output.n_samples, "w") as f:
-            f.write(N_SAMPLES)
+            f.write(str(N_SAMPLES))
 
 
 # ---- Rule 5: Create BAM Filelist
@@ -136,6 +149,11 @@ rule create_bam_list:
         with open(output.bam_list, 'w') as f:
             for bam in input.bams:
                 f.write(str(bam) + "\n")
+
+
+
+# ================ POPULATION ANALYSIS ================ #
+
 
 # ---- Rule 6: ANGSD ----
 # Runs per chromosome for efficiency; gathered in Rule 7
@@ -175,18 +193,75 @@ rule angsd:
               -out {params.data_dir}/angsd_runs/{params.name}/{wildcards.chrom}/population \
         """
 
+
 # ---- Rule 7: Gather Per-Chromosome ANGSD Files ----
-rule concat_angsd:
+
+#   -- Rule 7a: Gather Per-Chromosome Beagles --
+rule concat_beagle:
     input:
         beagle = expand(os.path.join(DATA_DIR, "angsd_runs/<name>/{chrom}/population.beagle.gz"), chrom=CHROMS),
-        mafs   = expand(os.path.join(DATA_DIR, "angsd_runs/<name>/{chrom}/population.mafs.gz"), chrom=CHROMS),
-        bcf    = expand(os.path.join(DATA_DIR, "angsd_runs/<name>/{chrom}/population.bcf"), chrom=CHROMS),
-        depth  = expand(os.path.join(DATA_DIR, "angsd_runs/<name>/{chrom}/population.depthSample"), chrom=CHROMS)
-        # add more inputs/outputs if additional ANGSD modules are used
     output:
-        beagle      = os.path.join(DATA_DIR, "angsd_runs/<name>/population.beagle.gz"),
-        mafs        = os.path.join(DATA_DIR, "angsd_runs/<name>/population.mafs.gz"),
-        bcf         = temp(os.path.join(DATA_DIR, "angsd_runs/<name>/population.bcf")),
+        beagle = os.path.join(DATA_DIR, "angsd_runs/<name>/population.beagle.gz"),
+    params:
+        name = config["output_name"]
+    threads: 16
+    resources:
+        runtime = 720,    # 12h
+        mem_mb = 16000,
+        cpus_per_task = lambda wildcards, threads: threads
+    shell:
+        # Beagle: keep header from first file only
+        """
+        (zcat {input.beagle[0]} | head -1 || true;
+            for f in {input.beagle}; do zcat $f | tail -n +2; done
+        ) | pigz -p {threads} > {output.beagle}
+        """
+
+#   -- Rule 7b: Gather Per-Chromosome MAFs --
+rule concat_mafs:
+    input:
+        mafs = expand(os.path.join(DATA_DIR, "angsd_runs/<name>/{chrom}/population.mafs.gz"), chrom=CHROMS),
+    output:
+        mafs = os.path.join(DATA_DIR, "angsd_runs/<name>/population.mafs.gz"),
+    params:
+        name = config["output_name"]
+    threads: 16
+    resources:
+        runtime = 720,    # 12h
+        mem_mb = 16000,
+        cpus_per_task = lambda wildcards, threads: threads
+    shell:
+        # MAFs: same header-once pattern as beagle
+        """
+        (zcat {input.mafs[0]} | head -1 || true; 
+            for f in {input.mafs}; do zcat $f | tail -n +2; done
+        ) | pigz -p {threads} > {output.mafs}
+        """
+
+#   -- Rule 7c: Gather Per-Chromosome BCF --
+rule concat_bcf:
+    input:
+        bcf = expand(os.path.join(DATA_DIR, "angsd_runs/<name>/{chrom}/population.bcf"), chrom=CHROMS),
+    output:
+        bcf = temp(os.path.join(DATA_DIR, "angsd_runs/<name>/population.bcf")),
+    params:
+        name = config["output_name"]
+    threads: 16
+    resources:
+        runtime = 1440,    # 24h
+        mem_mb = 16000,
+        cpus_per_task = lambda wildcards, threads: threads
+    shell:
+        # BCF: bcftools handles its own header merging
+        """
+        bcftools concat -o {output.bcf} -O b {input.bcf}
+        """
+
+#   -- Rule 7d: Gather Per-Chromosome Depth --
+rule concat_depth:
+    input:
+        depth  = expand(os.path.join(DATA_DIR, "angsd_runs/<name>/{chrom}/population.depthSample"), chrom=CHROMS)
+    output:
         depthSample = os.path.join(DATA_DIR, "angsd_runs/<name>/population.depthSample")
     params:
         name = config["output_name"]
@@ -197,25 +272,8 @@ rule concat_angsd:
         cpus_per_task = lambda wildcards, threads: threads
     run:
         import numpy as np
-
-        # --- Beagle: keep header from first file only ---
-        shell(
-            "(zcat {input.beagle[0]} | head -1 || true; "
-            " for f in {input.beagle}; do zcat $f | tail -n +2; done"
-            ") | pigz -p {threads} > {output.beagle}"
-        )
-
-        # --- MAFs: same header-once pattern ---
-        shell(
-            "(zcat {input.mafs[0]} | head -1 || true; "
-            " for f in {input.mafs}; do zcat $f | tail -n +2; done"
-            ") | pigz -p {threads} > {output.mafs}"
-        )
-
-        # --- BCF: bcftools handles its own header merging ---
-        shell("bcftools concat -o {output.bcf} -O b {input.bcf}")
-
-        # --- depthSample: element-wise sum across chromosomes ---
+        
+        # depthSample: element-wise sum across chromosomes
         depth_sum = None
         for f in input.depth:
             arr = np.loadtxt(f)
@@ -223,11 +281,15 @@ rule concat_angsd:
 
         assert depth_sum.shape[0] == N_SAMPLES, (
             f"depthSample row count ({depth_sum.shape[0]}) does not match "
-            f"sample count ({len(config['samples'])}). BAM list order may be inconsistent."
+            f"sample count ({N_SAMPLES}). BAM list order may be inconsistent."
         )
 
         np.savetxt(output.depthSample, depth_sum, fmt="%g")
         
+
+
+# ================ PHYLOGENETIC TREE ================ #
+
 
 # ---- Rule 8: Convert BCF --> VCF
 rule convert_bcf:
@@ -276,14 +338,16 @@ rule filter_vcf:
     output:
         vcf   = os.path.join(DATA_DIR, "angsd_runs/<name>/population_filtered.vcf.gz"),
         index = os.path.join(DATA_DIR, "angsd_runs/<name>/population_filtered.vcf.gz.tbi")
+    threads: 16
     resources:
-        runtime = 2160   # 36 hours
+        runtime = 2160,
+        mem_mb = 16000,
+        cpus_per_task = lambda wildcards, threads: threads
     shell:
         """
-        bcftools view -m2 -M2 -v snps {input.vcf} | \
-        bcftools filter -e 'F_MISSING > 0.2' | \
-        bcftools view --min-af 0.05:minor \
-            -o {output.vcf} -O z
+        bcftools view --threads {threads} -m2 -M2 -v snps \
+            -i 'F_MISSING <= 0.2 && MAF >= 0.05' \
+            -O z -o {output.vcf} {input.vcf}
         tabix -p vcf {output.vcf}
         """
 
@@ -329,6 +393,13 @@ rule iqtree_prep:
         """
 
 # ---- Rule 12: IQ-TREE ----
+
+def iqtree_mem_mb(wildcards, input, attempt):
+    sites = input.size / N_SAMPLES          # bytes / taxa ≈ sites (upper bound on patterns)
+    bytes_per_site = 32 * (N_SAMPLES - 2) + 4 * 1000
+    est_mb = 1.5 * sites * bytes_per_site / 1e6 + 4000
+    return int(min(attempt * max(est_mb, 16000), MAX_NODE_MB))
+
 # -m GTR+ASC = ascertainment bias correction
 # --bnni = branch NNI optimization for improved bootstrap accuracy
 rule iqtree:
@@ -341,8 +412,9 @@ rule iqtree:
         name = config["output_name"]
     threads: 16
     resources:
+        partition = "mem",
         runtime = 2880,     # 48 hours
-        mem_mb = lambda wc, input, attempt: attempt * max(6 * input.size_mb, 64000),    # 64GB or scale by input size
+        mem_mb = iqtree_mem_mb,
         cpus_per_task = lambda wildcards, threads: threads
     shell:
         """
@@ -356,39 +428,136 @@ rule iqtree:
                 --redo
         """
 
-# ---- Rule 12: Visualize IQ-TREE ----
-#                                           TODO: toytree broken?
-rule plot_tree:
+
+
+# ================ PCA ================ #
+
+PCANGSD_MIN_MAF = config.get("pcangsd_min_maf", 0.05)
+PCANGSD_TARGET_SITES = config.get("pcangsd_target_sites", 2_000_000)
+PCANGSD_THINNING_OFFSET = config.get("pcangsd_thinning_offset", 0)   # 0 .. K-1; for replicate testing
+
+# ---- Rule 13a: Count MAF-passing ANGSD sites ----
+# Sizes the thinning stride for PCAngsd. Locates the knownEM column by header name.
+rule count_maf_sites:
     input:
-        tree = "results/<name>/tree/population_filtered.contree"
+        mafs = os.path.join(DATA_DIR, "angsd_runs/<name>/population.mafs.gz")
     output:
-        png = "results/<name>/tree/tree.png"
-    conda:
-        "/WAVE/projects/whittalllab/conda_envs/visualization"
-    script:
-        "scripts/iqtree_visualize.py"
+        n_sites_maf = "results/<name>/pca/n_sites_maf.txt"
+    params:
+        min_maf = PCANGSD_MIN_MAF
+    shell:
+        r"""
+        zcat {input.mafs} | awk -v m={params.min_maf} '
+            NR == 1 {{
+                for (i = 1; i <= NF; i++) if ($i == "knownEM") mc = i
+                if (!mc) {{ print "knownEM column not found" > "/dev/stderr"; err = 1; exit 1 }}
+                next
+            }}
+            $mc >= m && $mc <= 1 - m {{ n++ }}
+            END {{ if (!err) print n + 0 }}
+        ' > {output.n_sites_maf}
+        """
 
 
-# ---- Rule 13: PCAngsd ----
+# ---- Rule 13b: MAF-filter + thin beagle for PCAngsd ----
+# Filter first, then thin, so the output holds ~PCANGSD_TARGET_SITES informative sites.
+# Beagle and mafs from one ANGSD run share site order, so they are walked in lockstep
+# Every MAF-passing beagle marker is checked against the mafs chr_pos, 
+# and both files must be exhausted together; any misalignment aborts.
+rule filter_thin_beagle_pca:
+    input:
+        beagle      = os.path.join(DATA_DIR, "angsd_runs/<name>/population.beagle.gz"),
+        mafs        = os.path.join(DATA_DIR, "angsd_runs/<name>/population.mafs.gz"),
+        n_sites_maf = "results/<name>/pca/n_sites_maf.txt"
+    output:
+        beagle  = os.path.join(DATA_DIR, "angsd_runs/<name>/population.pca.beagle.gz"),
+        n_sites = "results/<name>/pca/n_sites_pca.txt",
+        offset  = "results/<name>/pca/thinning_offset.txt"
+    params:
+        target  = PCANGSD_TARGET_SITES,
+        offset  = PCANGSD_THINNING_OFFSET,
+        min_maf = PCANGSD_MIN_MAF
+    threads: 4
+    resources:
+        runtime = 720,      # 12 hours; bottleneck is single-threaded decompression of the full beagle
+        mem_mb = 4000,
+        cpus_per_task = lambda wc, threads: threads
+    shell:
+        r"""
+        N=$(cat {input.n_sites_maf})
+        K=$(( (N + {params.target} - 1) / {params.target} ))
+        [ "$K" -lt 1 ] && K=1
+        if [ {params.offset} -ge "$K" ]; then
+            echo "pcangsd_thinning_offset ({params.offset}) must be < stride K ($K)" >&2; exit 1
+        fi
+
+        zcat {input.mafs} | awk -v k=$K -v off={params.offset} -v m={params.min_maf} -v bg=<(zcat {input.beagle}) '
+            BEGIN {{ getline hdr < bg; print hdr }}
+            NR == 1 {{
+                for (i = 1; i <= NF; i++) if ($i == "knownEM") mc = i
+                if (!mc) {{ print "knownEM column not found" > "/dev/stderr"; err = 1; exit 1 }}
+                next
+            }}
+            {{
+                if ((getline b < bg) <= 0) {{ print "beagle shorter than mafs" > "/dev/stderr"; err = 1; exit 1 }}
+                if ($mc >= m && $mc <= 1 - m) {{
+                    id = substr(b, 1, index(b, "\t") - 1)
+                    if (id != $1 "_" $2) {{ print "site mismatch: " id " vs " $1 "_" $2 > "/dev/stderr"; err = 1; exit 1 }}
+                    if (c++ % k == off) print b
+                }}
+            }}
+            END {{ if (!err && (getline b < bg) > 0) {{ print "beagle longer than mafs" > "/dev/stderr"; exit 1 }} }}
+        ' | pigz -p {threads} > {output.beagle}
+
+        zcat {output.beagle} | tail -n +2 | wc -l > {output.n_sites}
+        echo {params.offset} > {output.offset}
+        """
+
+
+# ---- Rule 14: PCAngsd ----
+
+# PCAngsd memory model
+# Measured peak RSS: ~20-22 B per site per individual.
+# Resident floor is 16 B (L 8 + E 4 + P 4, float32); the loader transiently holds two copies of L.
+PCANGSD_BYTES_PER_SITE_IND = 22
+PCANGSD_SAFETY = 1.5        # uncalibrated; drop to ~1.2 after a real benchmark
+PCANGSD_BASE_MB = 4000      # interpreter, numpy/scipy, N x N matrices
+
+def pcangsd_mem_mb(wildcards, input, attempt):
+    with open(input.n_sites) as f:
+        n_sites = int(f.read().strip())
+    first = PCANGSD_SAFETY * n_sites * N_SAMPLES * PCANGSD_BYTES_PER_SITE_IND / 1e6 + PCANGSD_BASE_MB
+    if first > MAX_NODE_MB:     # fail at submission instead of queueing a doomed job
+        raise ValueError(
+            f"PCAngsd needs ~{first/1e6:.2f} TB for {n_sites:,} sites x {N_SAMPLES} samples; "
+            f"ceiling is {MAX_NODE_MB/1e6:.1f} TB. Lower pcangsd_target_sites.")
+    return int(min(attempt * first, MAX_NODE_MB))   # retries scale; only the cap clips them
+
+
 rule pcangsd:
     input:
-        beagle = os.path.join(DATA_DIR, "angsd_runs/<name>/population.beagle.gz")
+        beagle  = os.path.join(DATA_DIR, "angsd_runs/<name>/population.pca.beagle.gz"),
+        n_sites = "results/<name>/pca/n_sites_pca.txt"
     output:
         cov = "results/<name>/pca/population.cov"
     params:
-        name = config["output_name"]
+        name    = config["output_name"],
+        min_maf = PCANGSD_MIN_MAF
+    benchmark:
+        "benchmarks/pcangsd/pcangsd.tsv"      # records max_rss for calibration
     threads: 8
     resources:
-        slurm_partition = "mem",
-        runtime = 2880,      # 48 hours
-        mem_mb = lambda wc, input: max(40 * input.size_mb, 4000),    # 4GB or scale by input size
-        cpus_per_task = lambda wildcards, threads: threads,
+        # slurm_partition = "mem",      # cmp should be sufficient with filtering + thinning
+        runtime = 1440,
+        mem_mb = pcangsd_mem_mb,
+        cpus_per_task = lambda wildcards, threads: threads
     shell:
         """
-        pcangsd -b {input.beagle} -o results/{params.name}/pca/population -t {threads}
+        pcangsd -b {input.beagle} -o results/{params.name}/pca/population \
+                --maf {params.min_maf} -t {threads}
         """
 
-# ---- Rule 14: Plot PCA ----
+# ---- Rule 15: Plot PCA ----
 rule plot_pca:
     input:
         cov   = "results/<name>/pca/population.cov",
@@ -396,10 +565,10 @@ rule plot_pca:
         sheet = config["sample_sheet"],
         taxa  = config["taxa_file"]
     output:
-        species    = "results/<name>/pca/pca_species.png",
-        taxon      = "results/<name>/pca/pca_taxon.png",
-        population = "results/<name>/pca/pca_population.png",
-        points     = "results/<name>/pca/points.csv"
+        species    = "results/<name>/pca/pc1_pc2/pca_species.png",
+        taxon      = "results/<name>/pca/pc1_pc2/pca_taxon.png",
+        population = "results/<name>/pca/pc1_pc2/pca_population.png",
+        points     = "results/<name>/pca/pc1_pc2/points.csv"
     params:
         max_zooms = config.get("pca_max_zooms", 4)
     conda:
@@ -408,12 +577,16 @@ rule plot_pca:
         "scripts/plot_pca.py"
 
 
-# ---- Rule 15: Count ANGSD sites ----
+
+# ================ DISTANCE MATRIX ================ #
+
+
+# ---- Rule 16: Count ANGSD sites ----
 rule count_sites:
     input:
         mafs = os.path.join(DATA_DIR, "angsd_runs/<name>/population.mafs.gz")
     output:
-        n_sites = "results/<name>/ngsdist/n_sites.txt"
+        n_sites = "results/<name>/ngsdist/n_sites.txt",
     shell:
         "zcat {input.mafs} | tail -n +2 | wc -l > {output.n_sites}"
 
@@ -421,14 +594,14 @@ rule count_sites:
 NGSDIST_TARGET_SITES = config.get("ngsdist_target_sites", 2_000_000)
 NGSDIST_THINNING_OFFSET = config.get("ngsdist_thinning_offset", 0)     # can be 0 .. k-1 - used for replicate testing
 
-# ---- Rule 16: Thin Beagle File ----
+# ---- Rule 17: Thin Beagle File ----
 # Needed for ngsDist due to memory constraints
-rule thin_beagle:
+rule thin_beagle_ngsdist:
     input:
         beagle  = os.path.join(DATA_DIR, "angsd_runs/<name>/population.beagle.gz"),
         n_sites = "results/<name>/ngsdist/n_sites.txt"
     output:
-        beagle  = os.path.join(DATA_DIR, "angsd_runs/<name>/population.thinned.beagle.gz"),
+        beagle  = os.path.join(DATA_DIR, "angsd_runs/<name>/population.ngsdist.beagle.gz"),
         n_sites = "results/<name>/ngsdist/n_sites_thinned.txt",
         offset = "results/<name>/ngsdist/thinning_offset.txt"
     params:
@@ -450,20 +623,19 @@ rule thin_beagle:
         """
 
 
-# ---- Rule 16: ngsDist ----
+# ---- Rule 18: ngsDist ----
 
 # Calculate memory needed for ngsDist
 GL_BYTES_PER_SITE_IND = 50  # from calibration, max_rss ~= 10000 MB = 1e10 bytes / (1e6 sites * 218 ind) ~= 50
 NGSDIST_OVERHEAD = 1.1      # for safety; overhead considered in max_rss
 NGSDIST_BASE_MB = 2000      # fixed cost
-MAX_NODE_MB = 1800000       # mem nodes have 2 TB ram each, use 1.8 TB ceiling
 
 def ngsdist_mem_mb(wildcards, input, attempt):
     with open(input.n_sites) as f:
         n_sites = int(f.read().strip())
     matrix_mb = n_sites * N_SAMPLES * GL_BYTES_PER_SITE_IND / 1e6
     request = attempt * (NGSDIST_OVERHEAD * matrix_mb + NGSDIST_BASE_MB)
-    return int(min(request, MAX_NODE_MB))
+    return int(min(request, MAX_NODE_MB))       # reuse the 1.8 TB ceiling
 
 rule ngsdist:
     input:
@@ -498,12 +670,12 @@ rule ngsdist:
             --verbose 2
         """
 
-# ---- Rule 17: Analyze Distance Matrix ----
+# ---- Rule 19: Analyze Distance Matrix ----
 # Reports:
 #   - Mean between-species pairwise distances with SE
 #   - Permutation tests for between-species distance comparisons
 #     (accounts for non-independence in pairwise distance matrices)
-#   - Focal analysis of putative hybrid CY_HUN_LP_267_Du-686:
+#   - Focal analysis of putative hybrid CY_BOU_LP_290_Du-739:
 #     mean distances to each species + permutation-based affinity tests
 rule analyze_ngsdist:
     input:
@@ -514,10 +686,14 @@ rule analyze_ngsdist:
     conda:
         "/WAVE/projects/whittalllab/conda_envs/visualization"
     script:
-        "scripts/ngsdist_analyze.py"
+        "scripts/analyze_ngsdist.py"
 
 
-# ---- Rule 18: Aggregate QC Report ----
+
+# ================ AGGREGATE QC ================ #
+
+
+# ---- Rule 20: Aggregate QC Report ----
 rule aggregate_qc:
     input:
         fastp_jsons = expand(os.path.join(DATA_DIR, "qc_reports_reads", "{sample}_fastp_report.json"), sample=SAMPLES),
@@ -527,6 +703,9 @@ rule aggregate_qc:
         csv     = "results/<name>/qc/aggregate_qc.csv",
         plot    = "results/<name>/qc/aggregate_qc.png",
         summary = "results/<name>/qc/aggregate_qc_summary.txt"
+    resources:
+        runtime = 240,      # 4 hours
+        mem_mb = 16000,     # 16 GB
     conda:
         "/WAVE/projects/whittalllab/conda_envs/visualization"
     script:
