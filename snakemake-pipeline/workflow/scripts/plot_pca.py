@@ -186,17 +186,22 @@ def run(cov_path, info_path, sheet_path, taxa_path, outdir, max_zooms=4, x_pc=1,
 
 if "snakemake" in globals():
     sm = snakemake  # noqa: F821  (injected by Snakemake's script: directive)
+    pca_dir = os.path.dirname(sm.output.species)
     # plot PC1 vs. PC2
     run(sm.input.cov, sm.input.info, sm.input.sheet, sm.input.taxa,
-        os.path.dirname(sm.output.species), getattr(sm.params, "max_zooms", 4))
+        os.path.join(pca_dir, "pc1_pc2/"), getattr(sm.params, "max_zooms", 4))
     # plot PC1 vs. PC3
     run(sm.input.cov, sm.input.info, sm.input.sheet, sm.input.taxa,
-        os.path.dirname(sm.output.species), getattr(sm.params, "max_zooms", 4),
-        x_pc = 1, y_pc = 2)
+        os.path.join(pca_dir, "pc1_pc3/"), getattr(sm.params, "max_zooms", 4),
+        x_pc = 1, y_pc = 3)
     # plot PC1 vs. PC4
     run(sm.input.cov, sm.input.info, sm.input.sheet, sm.input.taxa,
-        os.path.dirname(sm.output.species), getattr(sm.params, "max_zooms", 4),
+        os.path.join(pca_dir, "pc1_pc4/"), getattr(sm.params, "max_zooms", 4),
         x_pc = 1, y_pc = 4)
+    # plot PC3 vs. PC4
+    run(sm.input.cov, sm.input.info, sm.input.sheet, sm.input.taxa,
+        os.path.join(pca_dir, "pc3_pc4/"), getattr(sm.params, "max_zooms", 4),
+        x_pc = 3, y_pc = 4)
 
 elif __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
