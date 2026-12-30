@@ -10,4 +10,9 @@ taxa_file: "/WAVE/projects/whittalllab/dudleya/snakemake-pipeline/config/taxa.ya
 data_parent_dir: "/WAVE/datasets/whittalllab/dudleya/"
 output_name: "results-main"
 
-ngsdist_target_sites: 2000000   # beagle thinning
+# Beagle filtering + thinning for PCAngsd
+pcangsd_min_maf: 0.05
+pcangsd_target_sites: 2000000
+
+# Beagle thinning for ngsDist
+ngsdist_target_sites: 2000000
